@@ -1,0 +1,379 @@
+{
+  "board": "trending_daily",
+  "captured_date": "2026-11-28",
+  "generated_at": "2026-11-29T03:27:03.417571+00:00",
+  "repos": [
+    {
+      "rank": 1,
+      "metric": 1372,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "captured_date": "2026-11-28",
+      "owner": "elementalsouls",
+      "name": "Claude-BugHunter",
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars": 26997,
+      "forks": 2774,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        },
+        {
+          "slug": "security",
+          "name_zh": "安全 / 逆向"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "metric": 809,
+      "full_name": "obra/superpowers",
+      "captured_date": "2026-11-28",
+      "owner": "obra",
+      "name": "superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 328562,
+      "forks": 29204,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "metric": 561,
+      "full_name": "HKUDS/CLI-Anything",
+      "captured_date": "2026-11-28",
+      "owner": "HKUDS",
+      "name": "CLI-Anything",
+      "html_url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "language": "Python",
+      "stars": 67154,
+      "forks": 6179,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "metric": 391,
+      "full_name": "jingyaogong/minimind",
+      "captured_date": "2026-11-28",
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "html_url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars": 72507,
+      "forks": 9499,
+      "themes": [
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "metric": 214,
+      "full_name": "cursor/plugins",
+      "captured_date": "2026-11-28",
+      "owner": "cursor",
+      "name": "plugins",
+      "html_url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 20139,
+      "forks": 2280,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "metric": 717,
+      "full_name": "firecrawl/firecrawl",
+      "captured_date": "2026-11-28",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "html_url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "language": "TypeScript",
+      "stars": 211876,
+      "forks": 11156,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "metric": 131,
+      "full_name": "nginx/nginx",
+      "captured_date": "2026-11-28",
+      "owner": "nginx",
+      "name": "nginx",
+      "html_url": "https://github.com/nginx/nginx",
+      "description": "The official NGINX Open Source repository.",
+      "language": "C",
+      "stars": 33733,
+      "forks": 8504,
+      "themes": [
+        {
+          "slug": "security",
+          "name_zh": "安全 / 逆向"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "metric": 111,
+      "full_name": "openvinotoolkit/openvino",
+      "captured_date": "2026-11-28",
+      "owner": "openvinotoolkit",
+      "name": "openvino",
+      "html_url": "https://github.com/openvinotoolkit/openvino",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "language": "C++",
+      "stars": 13012,
+      "forks": 3839,
+      "themes": [
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        },
+        {
+          "slug": "learning",
+          "name_zh": "学习清单"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "metric": 499,
+      "full_name": "cathrynlavery/diagram-design",
+      "captured_date": "2026-11-28",
+      "owner": "cathrynlavery",
+      "name": "diagram-design",
+      "html_url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars": 74600,
+      "forks": 5039,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "metric": 519,
+      "full_name": "mvanhorn/last30days-skill",
+      "captured_date": "2026-11-28",
+      "owner": "mvanhorn",
+      "name": "last30days-skill",
+      "html_url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "language": "Python",
+      "stars": 76508,
+      "forks": 6808,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "metric": 293,
+      "full_name": "google-labs-code/stitch-skills",
+      "captured_date": "2026-11-28",
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "html_url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars": 13820,
+      "forks": 1661,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "metric": 907,
+      "full_name": "mjmirza/app-store-compliance",
+      "captured_date": "2026-11-28",
+      "owner": "mjmirza",
+      "name": "app-store-compliance",
+      "html_url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "stars": 8403,
+      "forks": 653,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "metric": 270,
+      "full_name": "Tracer-Cloud/opensre",
+      "captured_date": "2026-11-28",
+      "owner": "Tracer-Cloud",
+      "name": "opensre",
+      "html_url": "https://github.com/Tracer-Cloud/opensre",
+      "description": "The open-source agent for CI/CD reliability.",
+      "language": "Python",
+      "stars": 16330,
+      "forks": 2187,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "infra",
+          "name_zh": "基础设施"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "metric": 495,
+      "full_name": "toeverything/AFFiNE",
+      "captured_date": "2026-11-28",
+      "owner": "toeverything",
+      "name": "AFFiNE",
+      "html_url": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars": 79782,
+      "forks": 5884,
+      "themes": [
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "metric": 664,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "captured_date": "2026-11-28",
+      "owner": "XiaoYouChR",
+      "name": "Ghost-Downloader-3",
+      "html_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "language": "Python",
+      "stars": 20373,
+      "forks": 1315,
+      "themes": [
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        },
+        {
+          "slug": "frontend",
+          "name_zh": "前端 / 设计"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "metric": 517,
+      "full_name": "zhouxiaoka/autoclip",
+      "captured_date": "2026-11-28",
+      "owner": "zhouxiaoka",
+      "name": "autoclip",
+      "html_url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 17997,
+      "forks": 2538,
+      "themes": [
+        {
+          "slug": "agent-skills",
+          "name_zh": "Agent / Skills"
+        },
+        {
+          "slug": "devtools",
+          "name_zh": "开发工具"
+        },
+        {
+          "slug": "ai-ml",
+          "name_zh": "AI / 模型"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Weekly GitHub trending radar for founders — curated picks, theme boards, and historical snapshots.
 
 **Latest weekly snapshot:** [2026-W48](./weekly/2026-W48.md) (captured 2026-11-28)  
-Generated: 2026-11-29 03:10 UTC
+Generated: 2026-11-29 03:27 UTC
 
 ## This week · Top 15
 
@@ -30,12 +30,19 @@ Full list → [`weekly/2026-W48.md`](./weekly/2026-W48.md)
 ## Browse
 
 - [`weekly/`](./weekly/) — weekly Trending snapshots
+- [`daily/`](./daily/) — daily snapshots · latest [`daily/2026-11-28.md`](./daily/2026-11-28.md)
+- [`themes/`](./themes/README.md) — weekly board by theme
+  - [Agent / Skills](./themes/agent-skills.md) (13)
+  - [开发工具](./themes/devtools.md) (5)
+  - [前端 / 设计](./themes/frontend.md) (2)
+  - [AI / 模型](./themes/ai-ml.md) (6)
+  - [其他](./themes/other.md) (2)
 - [`curated/`](./curated/README.md) — 5 hand-picked repos
 - [`data/`](./data/) — machine-readable JSON
 
 ## About
 
-This repo is the public mirror of rankings we maintain for builders and founders (日/周热榜 + 自选).  
+This repo is the public mirror of rankings we maintain for builders and founders (日/周热榜 + 主题 + 自选).  
 Data is exported from our intel pipeline; it is **not** an official GitHub product.
 
 ## License
