@@ -6,6 +6,25 @@
 >
 > 数据快照：2026 年 12 月 · 按 star 倒序 · 每个项目一句中文说明
 
+## 2026 年最火的 10 个项目
+
+> 2026 年新建、按 star 排。想看全库历史总榜的话，前三是 build-your-own-x（56.9 万）、awesome（55.2 万）、public-apis（50.5 万）。
+
+| # | 项目 | ★ Star | 一句话 |
+| ---: | --- | ---: | --- |
+| 01 | [morluto/rea](https://github.com/morluto/rea) | 49.8 万 | 用智能体逆向分析任何东西，从应用行为一直到原生二进制文件 |
+| 02 | [mattpocock/skills](https://github.com/mattpocock/skills) | 34.6 万 | 给真正的工程师的技能。直接来自我的 .agents 目录 |
+| 03 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 32.2 万 | 智能体框架性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全以及研究优先的开发方式 |
+| 04 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 29.4 万 | DeepSeek Harness：一切都是插件 |
+| 05 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 24.1 万 | 一个用于改善 Claude Code 行为的 CLAUDE.md 文件，源自 Andrej Karpathy 对 LLM 编程陷阱的观察 |
+| 06 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 21.1 万 | 让你的 AI 智能体像屋里最懒的资深开发者那样思考。最好的代码是你从未写过的代码 |
+| 07 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 19.5 万 | 一个由 agent 管理的博物馆展品，使用 Rust 与 Gajae-Code / LazyCodex 构建 |
+| 08 | [stablyai/orca](https://github.com/stablyai/orca) | 17.8 万 | Orca 让你用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一群 bot。支持桌面端、移动端和远程运行时 |
+| 09 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 16.0 万 | 将任何代码库及其文档、SQL schema、配置和 PDF 转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify skill：本地确定性 AST 解析，每条边都有解释，无需向量存储 |
+| 10 | [garrytan/gstack](https://github.com/garrytan/gstack) | 14.4 万 | 交付可信任的 agent 编写代码：审查、QA、破坏性命令防护，以及自带证据的 PR，适用于 Claude Code 和其他编程 agent |
+
+---
+
 ## 为什么这么分
 
 上个月我把这一年存下来的项目重新过了一遍，295 个。
@@ -17,31 +36,6 @@
 不是「有哪些 AI 工具」。
 
 所以换了个存法：295 个归成 13 句，每一句都是我自己会在心里默念的那种话。下面是这 13 句，和它们各自收着的项目——**一个不漏，都有名字，你可以直接搜**。
-
-## 这份清单可以直接当 skill 用
-
-如果你不想一个一个翻，仓库里带了个 skill：**github-radar**。
-
-装好之后，你在 Claude Code、Codex 或 DSH 里说「我 token 老不够用」「我的 AI 老是忘事」「帮我找个替代 Photoshop 的」，它会自己搜出最合适的几个，告诉你先做什么，需要的话直接 clone 下来。
-
-装法：
-
-```bash
-git clone https://github.com/iamazhi/github-trending-radar.git
-cp -r github-trending-radar/skills/github-radar ~/.dsh/skills/   # Claude Code 用 ~/.claude/skills/，Cursor 放到 .cursor/skills/
-```
-
-它查的就是上面这份 295 项的清单，按 13 句话分好，每个方向有三个「先装这个」的推荐。命令就三条：
-
-```bash
-python3 scripts/radar.py find "我的 AI 总是忘事"
-python3 scripts/radar.py show rtk-ai/rtk
-python3 scripts/radar.py clone rtk-ai/rtk --to ./repos
-```
-
-返回的也是三样：项目是什么、为什么适合你、下一步做什么。详情见 [`skills/README.md`](./skills/README.md)。
-
----
 
 ## 目录
 
