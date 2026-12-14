@@ -27,6 +27,8 @@ description: >-
 
 ## 命令
 
+> 下面命令在 skill 目录下执行（把 `<skill>` 换成你安装它的实际路径）。
+
 ```bash
 # 看 13 个方向
 python3 scripts/radar.py buckets
