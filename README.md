@@ -6,6 +6,8 @@
 >
 > 数据快照：2026 年 12 月 · 按 star 倒序 · 每个项目一句中文说明
 
+**自带 skill：`github-radar`** —— 说一句话（比如「我 token 老不够用」），它就从这 295 个项目里挑出最合适的几个，告诉你下一步做什么，需要的话直接 clone 到本地。装法见下方「这份清单可以直接当 skill 用」。
+
 ## 2026 年最火的 10 个项目
 
 > 2026 年新建、按 star 排。想看全库历史总榜的话，前三是 build-your-own-x（56.9 万）、awesome（55.2 万）、public-apis（50.5 万）。
@@ -656,12 +658,10 @@ agent 再聪明，也只活在终端里。它看不见你的浏览器，打不�
 
 ## 关于这个仓库
 
-这里是公开镜像，数据来自我们的情报流水线。年度清单之外，仓库里还有这些：
+一份 2026 年度开源清单：295 个项目、13 个方向，每个一句中文说明，按 star 倒序。
 
-- [`weekly/`](./weekly/) — 每周 Trending 快照
-- [`daily/`](./daily/) — 每日快照
-- [`themes/`](./themes/README.md) — 按主题的周榜
-- [`curated/`](./curated/README.md) — 自选仓
-- [`data/`](./data/) — 机器可读 JSON
+- 主表就是这份 README
+- 配图在 [`images/2026/`](./images/2026/)
+- 可安装的 skill 在 [`skills/github-radar/`](./skills/github-radar/)，用法见 [`skills/README.md`](./skills/README.md)
 
-榜单不是 GitHub 官方产品。Linked projects 各自保留自己的许可证，本仓库内容按 CC0-1.0 放出。
+Linked projects 各自保留自己的许可证，本仓库内容按 CC0-1.0 放出。
