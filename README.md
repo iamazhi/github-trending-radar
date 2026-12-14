@@ -18,6 +18,31 @@
 
 所以换了个存法：295 个归成 13 句，每一句都是我自己会在心里默念的那种话。下面是这 13 句，和它们各自收着的项目——**一个不漏，都有名字，你可以直接搜**。
 
+## 这份清单可以直接当 skill 用
+
+如果你不想一个一个翻，仓库里带了个 skill：**github-radar**。
+
+装好之后，你在 Claude Code、Codex 或 DSH 里说「我 token 老不够用」「我的 AI 老是忘事」「帮我找个替代 Photoshop 的」，它会自己搜出最合适的几个，告诉你先做什么，需要的话直接 clone 下来。
+
+装法：
+
+```bash
+git clone https://github.com/iamazhi/github-trending-radar.git
+cp -r github-trending-radar/skills/github-radar ~/.dsh/skills/   # Claude Code 用 ~/.claude/skills/，Cursor 放到 .cursor/skills/
+```
+
+它查的就是上面这份 295 项的清单，按 13 句话分好，每个方向有三个「先装这个」的推荐。命令就三条：
+
+```bash
+python3 scripts/radar.py find "我的 AI 总是忘事"
+python3 scripts/radar.py show rtk-ai/rtk
+python3 scripts/radar.py clone rtk-ai/rtk --to ./repos
+```
+
+返回的也是三样：项目是什么、为什么适合你、下一步做什么。详情见 [`skills/README.md`](./skills/README.md)。
+
+---
+
 ## 目录
 
 | # | 这一句 | 项目数 |

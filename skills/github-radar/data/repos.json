@@ -1,0 +1,4690 @@
+{
+ "meta": {
+  "title": "2026 年 GitHub 开源项目清单",
+  "snapshot": "2026-12",
+  "count": 295,
+  "source": "github-trending-radar",
+  "usage": "按 star 倒序；desc 是一句中文说明；bucket 是「如果你想要……」那一句"
+ },
+ "buckets": [
+  {
+   "slug": "save-money",
+   "question": "如果你想要少花点钱，用上一样的 AI",
+   "label": "省钱",
+   "summary": "把额度、token、单价三件事分开治",
+   "count": 12,
+   "intent": [
+    "省钱",
+    "便宜",
+    "免费",
+    "token",
+    "额度",
+    "限流",
+    "订阅费",
+    "账单",
+    "白嫖",
+    "成本"
+   ],
+   "picks": [
+    "rtk-ai/rtk",
+    "headroomlabs-ai/headroom",
+    "cheaper-inference/OmniRoute"
+   ]
+  },
+  {
+   "slug": "local",
+   "question": "如果你想要让模型跑在自己的电脑上",
+   "label": "本地算力",
+   "summary": "显存调度、量化、显卡解锁",
+   "count": 16,
+   "intent": [
+    "本地",
+    "自己的电脑",
+    "离线",
+    "显卡",
+    "显存",
+    "量化",
+    "ollama",
+    "llama",
+    "不联网"
+   ],
+   "picks": [
+    "ggml-org/llama.cpp",
+    "jundot/omlx",
+    "Zagitta/gpu-unlock"
+   ]
+  },
+  {
+   "slug": "memory",
+   "question": "如果你想要让 AI 记住你的项目和资料",
+   "label": "记忆",
+   "summary": "记会话、建图谱、把资料变成它能吃的样子",
+   "count": 20,
+   "intent": [
+    "记忆",
+    "记住",
+    "忘记",
+    "忘事",
+    "上下文",
+    "知识库",
+    "图谱",
+    "rag",
+    "资料",
+    "文档"
+   ],
+   "picks": [
+    "thedotmack/claude-mem",
+    "Graphify-Labs/graphify",
+    "virgiliojr94/book-to-skill"
+   ]
+  },
+  {
+   "slug": "craft",
+   "question": "如果你想要让 AI 写的东西能直接交出去",
+   "label": "纪律",
+   "summary": "先立规矩、再查后账、最后要品味",
+   "count": 39,
+   "intent": [
+    "审查",
+    "review",
+    "规矩",
+    "规范",
+    "质量",
+    "安全",
+    "审计",
+    "品味",
+    "设计",
+    "代码审查",
+    "不靠谱"
+   ],
+   "picks": [
+    "github/spec-kit",
+    "garrytan/gstack",
+    "heydamir/unslop"
+   ]
+  },
+  {
+   "slug": "parallel",
+   "question": "如果你想要让一群 AI 同时替你干活",
+   "label": "队伍",
+   "summary": "选底座、开队伍、人能离开键盘",
+   "count": 36,
+   "intent": [
+    "多agent",
+    "多个agent",
+    "并行",
+    "同时",
+    "队伍",
+    "编排",
+    "远程",
+    "手机",
+    "长时"
+   ],
+   "picks": [
+    "bytedance/deer-flow",
+    "ruvnet/ruflo",
+    "pingdotgg/t3code"
+   ]
+  },
+  {
+   "slug": "hands",
+   "question": "如果你想要让 AI 替你操作软件和网页",
+   "label": "装手",
+   "summary": "命令行、MCP、浏览器和协议",
+   "count": 19,
+   "intent": [
+    "浏览器",
+    "网页",
+    "操作软件",
+    "excel",
+    "office",
+    "自动化",
+    "mcp",
+    "cli",
+    "抓取",
+    "爬"
+   ],
+   "picks": [
+    "HKUDS/CLI-Anything",
+    "ChromeDevTools/chrome-devtools-mcp",
+    "iOfficeAI/OfficeCLI"
+   ]
+  },
+  {
+   "slug": "content",
+   "question": "如果你想要一次做出一整批内容",
+   "label": "内容",
+   "summary": "从脚本到成片到发布，一条流水线",
+   "count": 26,
+   "intent": [
+    "视频",
+    "内容",
+    "自媒体",
+    "剪辑",
+    "图文",
+    "发布",
+    "ppt",
+    "图片",
+    "文案",
+    "流量"
+   ],
+   "picks": [
+    "harry0703/MoneyPrinterTurbo",
+    "heygen-com/hyperframes",
+    "hugohe3/ppt-master"
+   ]
+  },
+  {
+   "slug": "expertise",
+   "question": "如果你想让 AI 顶上你不懂的那一行",
+   "label": "专业",
+   "summary": "把一门手艺的方法论打包给它",
+   "count": 17,
+   "intent": [
+    "专业",
+    "论文",
+    "学术",
+    "营销",
+    "科研",
+    "行业",
+    "技能包",
+    "方法论"
+   ],
+   "picks": [
+    "anthropics/skills",
+    "coreyhaines31/marketingskills",
+    "Imbad0202/academic-research-skills"
+   ]
+  },
+  {
+   "slug": "money",
+   "question": "如果你想要多一点收入",
+   "label": "变现",
+   "summary": "求职、交易、副业",
+   "count": 11,
+   "intent": [
+    "赚钱",
+    "收入",
+    "求职",
+    "面试",
+    "交易",
+    "副业",
+    "变现",
+    "股票",
+    "找工作"
+   ],
+   "picks": [
+    "career-ops-hq/career-ops",
+    "TauricResearch/TradingAgents",
+    "ZhuLinsen/daily_stock_analysis"
+   ]
+  },
+  {
+   "slug": "replace",
+   "question": "如果你想要换掉那个每月扣钱的软件",
+   "label": "退订",
+   "summary": "每一件都对着一个具体的付款对象",
+   "count": 34,
+   "intent": [
+    "替代",
+    "平替",
+    "换掉",
+    "退订",
+    "停止收费",
+    "开源替代",
+    "免费软件",
+    "软件"
+   ],
+   "picks": [
+    "storytold/photocraft",
+    "OpenCut-app/OpenCut",
+    "apple/container"
+   ]
+  },
+  {
+   "slug": "build",
+   "question": "如果你想要自己造一个东西",
+   "label": "自造",
+   "summary": "运行时、网关、监控、部署",
+   "count": 15,
+   "intent": [
+    "自建",
+    "自己搭",
+    "部署",
+    "服务器",
+    "运维",
+    "框架",
+    "运行时",
+    "网关"
+   ],
+   "picks": [
+    "nodejs/node",
+    "nginx/nginx",
+    "prometheus/prometheus"
+   ]
+  },
+  {
+   "slug": "learn",
+   "question": "如果你想要从零学明白一件事",
+   "label": "补课",
+   "summary": "清单、书、从零实现",
+   "count": 27,
+   "intent": [
+    "学习",
+    "教程",
+    "入门",
+    "课程",
+    "书",
+    "从零",
+    "原理",
+    "清单"
+   ],
+   "picks": [
+    "codecrafters-io/build-your-own-x",
+    "521xueweihan/HelloGitHub",
+    "jingyaogong/minimind"
+   ]
+  },
+  {
+   "slug": "play",
+   "question": "如果你想要折腾点好玩的",
+   "label": "折腾",
+   "summary": "硬件、逆向、奇观",
+   "count": 23,
+   "intent": [
+    "好玩",
+    "折腾",
+    "逆向",
+    "破解",
+    "硬件",
+    "游戏",
+    "奇观",
+    "玩具"
+   ],
+   "picks": [
+    "NationalSecurityAgency/ghidra",
+    "ruvnet/RuView",
+    "boykopovar/AnyPS5"
+   ]
+  }
+ ],
+ "repos": [
+  {
+   "name": "codecrafters-io/build-your-own-x",
+   "stars": 568954,
+   "lang": "Markdown",
+   "desc": "通过从零开始重现你喜欢的技术来掌握编程",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2018-05-09",
+   "archived": false
+  },
+  {
+   "name": "sindresorhus/awesome",
+   "stars": 551762,
+   "lang": "—",
+   "desc": "关于各种有趣主题的 Awesome 列表 [注意：等我处理完现有 PR 之前，Pull Request 暂时关闭]",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2014-07-11",
+   "archived": false
+  },
+  {
+   "name": "public-apis/public-apis",
+   "stars": 504548,
+   "lang": "Python",
+   "desc": "免费 API 的集合列表",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2016-03-20",
+   "archived": false
+  },
+  {
+   "name": "morluto/rea",
+   "stars": 497622,
+   "lang": "TypeScript",
+   "desc": "用智能体逆向分析任何东西，从应用行为一直到原生二进制文件",
+   "bucket": "play",
+   "tags": [
+    "security",
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-04-14",
+   "archived": false
+  },
+  {
+   "name": "openclaw/openclaw",
+   "stars": 396080,
+   "lang": "TypeScript",
+   "desc": "真正能干实事的 AI。任何操作系统。任何平台。龙虾之道",
+   "bucket": "parallel",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-11-24",
+   "archived": false
+  },
+  {
+   "name": "mattpocock/skills",
+   "stars": 345761,
+   "lang": "Shell",
+   "desc": "给真正的工程师的技能。直接来自我的 .agents 目录",
+   "bucket": "craft",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-02-03",
+   "archived": false
+  },
+  {
+   "name": "awesome-selfhosted/awesome-selfhosted",
+   "stars": 345692,
+   "lang": "—",
+   "desc": "可托管在自己服务器上的自由软件网络服务和 Web 应用列表",
+   "bucket": "replace",
+   "tags": [
+    "replace",
+    "selfhost"
+   ],
+   "themes": [
+    "learning"
+   ],
+   "created": "2015-06-01",
+   "archived": false
+  },
+  {
+   "name": "vinta/awesome-python",
+   "stars": 339731,
+   "lang": "Python",
+   "desc": "回答“我想用 Python 做 X，该用哪个工具？”的权威列表",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2014-06-27",
+   "archived": false
+  },
+  {
+   "name": "obra/superpowers",
+   "stars": 336944,
+   "lang": "Shell",
+   "desc": "一个行之有效的智能体技能框架和软件开发方法论",
+   "bucket": "craft",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-10-09",
+   "archived": false
+  },
+  {
+   "name": "affaan-m/ECC",
+   "stars": 321925,
+   "lang": "JavaScript",
+   "desc": "智能体框架性能优化系统。为 Claude Code、Codex、Opencode、Cursor 等提供技能、直觉、记忆、安全以及研究优先的开发方式",
+   "bucket": "craft",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-01-18",
+   "archived": false
+  },
+  {
+   "name": "deepseek-ai/deepseek-harness",
+   "stars": 294117,
+   "lang": "TypeScript",
+   "desc": "DeepSeek Harness：一切都是插件",
+   "bucket": "parallel",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-08-13",
+   "archived": false
+  },
+  {
+   "name": "NousResearch/hermes-agent",
+   "stars": 271207,
+   "lang": "Python",
+   "desc": "与你共同成长的智能体",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-07-22",
+   "archived": false
+  },
+  {
+   "name": "trimstray/the-book-of-secret-knowledge",
+   "stars": 265562,
+   "lang": "—",
+   "desc": "汇集了启发性的列表、手册、速查表、博客、技巧、单行命令、CLI/Web 工具等",
+   "bucket": "learn",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "security",
+    "infra",
+    "devtools"
+   ],
+   "created": "2018-06-23",
+   "archived": false
+  },
+  {
+   "name": "multica-ai/andrej-karpathy-skills",
+   "stars": 240702,
+   "lang": "—",
+   "desc": "一个用于改善 Claude Code 行为的 CLAUDE.md 文件，源自 Andrej Karpathy 对 LLM 编程陷阱的观察",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-27",
+   "archived": false
+  },
+  {
+   "name": "anomalyco/opencode",
+   "stars": 232683,
+   "lang": "TypeScript",
+   "desc": "开源的编程智能体",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-04-30",
+   "archived": false
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "stars": 219821,
+   "lang": "TypeScript",
+   "desc": "让你的智能体更聪明的知识基础设施。通过一个 API 搜索、抓取并访问 550+ 数据提供商",
+   "bucket": "memory",
+   "tags": [
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2024-04-15",
+   "archived": false
+  },
+  {
+   "name": "yt-dlp/yt-dlp",
+   "stars": 215030,
+   "lang": "Python",
+   "desc": "功能丰富的命令行音视频下载器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2020-10-26",
+   "archived": false
+  },
+  {
+   "name": "DigitalPlatDev/FreeDomain",
+   "stars": 210984,
+   "lang": "Markdown",
+   "desc": "面向所有人的免费域名注册和实用 DNS 学习资源",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "learning"
+   ],
+   "created": "2024-05-30",
+   "archived": false
+  },
+  {
+   "name": "DietrichGebert/ponytail",
+   "stars": 210804,
+   "lang": "JavaScript",
+   "desc": "让你的 AI 智能体像屋里最懒的资深开发者那样思考。最好的代码是你从未写过的代码",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-06-12",
+   "archived": false
+  },
+  {
+   "name": "anthropics/skills",
+   "stars": 207497,
+   "lang": "Python",
+   "desc": "Agent Skills 的公共仓库",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-09-22",
+   "archived": false
+  },
+  {
+   "name": "microsoft/markitdown",
+   "stars": 201287,
+   "lang": "Python",
+   "desc": "用于将文件和办公文档转换为 Markdown 的 Python 工具",
+   "bucket": "memory",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2024-11-13",
+   "archived": false
+  },
+  {
+   "name": "avelino/awesome-go",
+   "stars": 198315,
+   "lang": "Go",
+   "desc": "Go 框架、库、软件的精选清单",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2014-07-06",
+   "archived": false
+  },
+  {
+   "name": "ultraworkers/claw-code",
+   "stars": 194570,
+   "lang": "Rust",
+   "desc": "一个由 agent 管理的博物馆展品，使用 Rust 与 Gajae-Code / LazyCodex 构建",
+   "bucket": "play",
+   "tags": [
+    "parallel"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-03-31",
+   "archived": false
+  },
+  {
+   "name": "521xueweihan/HelloGitHub",
+   "stars": 193801,
+   "lang": "Python",
+   "desc": "每月推荐有趣、入门级的开源项目",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2016-05-04",
+   "archived": false
+  },
+  {
+   "name": "stablyai/orca",
+   "stars": 178092,
+   "lang": "TypeScript",
+   "desc": "Orca 让你用自己的订阅（例如 Claude Code、Grok、Agy、Codex）运行一群 bot。支持桌面端、移动端和远程运行时",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-17",
+   "archived": false
+  },
+  {
+   "name": "msitarzewski/agency-agents",
+   "stars": 174443,
+   "lang": "Shell",
+   "desc": "触手可及的完整 AI agency",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2025-10-13",
+   "archived": false
+  },
+  {
+   "name": "clash-verge-rev/clash-verge-rev",
+   "stars": 164017,
+   "lang": "TypeScript",
+   "desc": "基于 Tauri 的现代 GUI 客户端，支持在 Windows、macOS 和 Linux 上运行，提供定制化代理体验",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "frontend",
+    "devtools"
+   ],
+   "created": "2023-11-21",
+   "archived": false
+  },
+  {
+   "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 163030,
+   "lang": "Python",
+   "desc": "一项 AI skill，为跨多个平台构建专业 UI/UX 提供设计智能",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2025-11-30",
+   "archived": false
+  },
+  {
+   "name": "farion1231/cc-switch",
+   "stars": 160779,
+   "lang": "Rust",
+   "desc": "面向 Claude Code、Codex、OpenCode、DeepSeek Harness 等的跨平台桌面 All-in-One 助手。唯一官网：ccswitch.io",
+   "bucket": "parallel",
+   "tags": [
+    "save-money"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-08-04",
+   "archived": false
+  },
+  {
+   "name": "Graphify-Labs/graphify",
+   "stars": 160324,
+   "lang": "Python",
+   "desc": "将任何代码库及其文档、SQL schema、配置和 PDF 转换为可查询的知识图谱。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify skill：本地确定性 AST 解析，每条边都有解释，无需向量存储",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-03",
+   "archived": false
+  },
+  {
+   "name": "anthropics/claude-code",
+   "stars": 159111,
+   "lang": "TypeScript",
+   "desc": "Claude Code 是一款 agentic 编程工具，驻留在你的终端中，理解你的代码库，并通过自然语言命令执行日常任务、解释复杂代码和处理 git 工作流，帮助你更快地编写代码",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-02-22",
+   "archived": false
+  },
+  {
+   "name": "github/spec-kit",
+   "stars": 155358,
+   "lang": "Python",
+   "desc": "帮助你入门 SDD 或任何其他流程的工具包！",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2025-08-21",
+   "archived": false
+  },
+  {
+   "name": "harry0703/MoneyPrinterTurbo",
+   "stars": 148963,
+   "lang": "Python",
+   "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2024-03-11",
+   "archived": false
+  },
+  {
+   "name": "Shubhamsaboo/awesome-llm-apps",
+   "stars": 147857,
+   "lang": "Python",
+   "desc": "100+ AI Agents、Agent Skills 和 RAG 应用",
+   "bucket": "learn",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2024-04-29",
+   "archived": false
+  },
+  {
+   "name": "iptv-org/iptv",
+   "stars": 146607,
+   "lang": "TypeScript",
+   "desc": "来自世界各地的公开 IPTV 频道集合",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2018-11-14",
+   "archived": false
+  },
+  {
+   "name": "garrytan/gstack",
+   "stars": 143800,
+   "lang": "TypeScript",
+   "desc": "交付可信任的 agent 编写代码：审查、QA、破坏性命令防护，以及自带证据的 PR，适用于 Claude Code 和其他编程 agent",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-11",
+   "archived": false
+  },
+  {
+   "name": "VoltAgent/awesome-design-md",
+   "stars": 139760,
+   "lang": "—",
+   "desc": "由热门品牌设计系统分析而成的 DESIGN.md 文件集合。将其中一个放入你的项目，让编程 agent 生成匹配的 UI",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "frontend",
+    "learning"
+   ],
+   "created": "2026-03-31",
+   "archived": false
+  },
+  {
+   "name": "openai/codex",
+   "stars": 138124,
+   "lang": "Rust",
+   "desc": "在终端中运行的轻量级编程 agent",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-04-13",
+   "archived": false
+  },
+  {
+   "name": "ggml-org/llama.cpp",
+   "stars": 137740,
+   "lang": "C++",
+   "desc": "本地跑大模型的底层引擎，很多工具的上游",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2023-03-10",
+   "archived": false
+  },
+  {
+   "name": "Leonxlnx/taste-skill",
+   "stars": 128752,
+   "lang": "JavaScript",
+   "desc": "为编程 agent 赋予品味的 Agent skills：艺术指导、参考图像和浏览器检查，而非千篇一律的 AI 页面",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-02-19",
+   "archived": false
+  },
+  {
+   "name": "earendil-works/pi",
+   "stars": 126922,
+   "lang": "TypeScript",
+   "desc": "AI agent 工具包：统一的 LLM API、agent 循环、TUI、编程 agent CLI",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-08-09",
+   "archived": false
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "stars": 126534,
+   "lang": "Python",
+   "desc": "VoiceStudio 是开源、完全本地部署的 ElevenLabs 替代方案",
+   "bucket": "replace",
+   "tags": [
+    "content",
+    "selfhost"
+   ],
+   "themes": [
+    "ai-ml",
+    "devtools",
+    "learning"
+   ],
+   "created": "2026-04-09",
+   "archived": false
+  },
+  {
+   "name": "JuliusBrussee/caveman",
+   "stars": 126424,
+   "lang": "Go",
+   "desc": "能用少量 token 解决的事，何必用大量 token。面向编程 agent 的 Skill + 本地代理：更简短的答案、更小的工具输出，且所有原文均可恢复",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-04",
+   "archived": false
+  },
+  {
+   "name": "TauricResearch/TradingAgents",
+   "stars": 126202,
+   "lang": "TypeScript",
+   "desc": "TradingAgents：迈向 agentic 金融研究",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2024-12-28",
+   "archived": false
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": 125849,
+   "lang": "Rust",
+   "desc": "为你的 coding agent 打造的设计词汇。用 polish 和 bolder 引导方向，用 critique 和 audit 进行评审，在发布前捕捉 AI 生成的粗糙内容",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-11-16",
+   "archived": false
+  },
+  {
+   "name": "addyosmani/agent-skills",
+   "stars": 124412,
+   "lang": "JavaScript",
+   "desc": "面向 AI coding agent 的生产级工程技能",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-15",
+   "archived": false
+  },
+  {
+   "name": "nodejs/node",
+   "stars": 123780,
+   "lang": "JavaScript",
+   "desc": "JavaScript 运行时，一堆工具的底盘",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2014-11-26",
+   "archived": false
+  },
+  {
+   "name": "thedotmack/claude-mem",
+   "stars": 122728,
+   "lang": "TypeScript",
+   "desc": "为每个 agent 提供跨会话的持久上下文",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-08-31",
+   "archived": false
+  },
+  {
+   "name": "sherlock-project/sherlock",
+   "stars": 122598,
+   "lang": "Python",
+   "desc": "输入用户名，扫遍全网社交账号",
+   "bucket": "play",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "security",
+    "devtools"
+   ],
+   "created": "2018-12-24",
+   "archived": false
+  },
+  {
+   "name": "paperclipai/paperclip",
+   "stars": 121371,
+   "lang": "TypeScript",
+   "desc": "大家用来在工作中管理 agent 的开源应用",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-02",
+   "archived": false
+  },
+  {
+   "name": "Panniantong/Agent-Reach",
+   "stars": 119901,
+   "lang": "Python",
+   "desc": "让你的 AI agent 拥有看遍整个互联网的眼睛。读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-02-24",
+   "archived": false
+  },
+  {
+   "name": "nexu-io/open-design",
+   "stars": 112077,
+   "lang": "TypeScript",
+   "desc": "首个协作式 AI 设计 agent 工作空间。本地优先且开源。与团队和 AI agent 一起创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频。在同一工作空间中分享作品、交换反馈并共同迭代",
+   "bucket": "content",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-28",
+   "archived": false
+  },
+  {
+   "name": "D4Vinci/Scrapling",
+   "stars": 109205,
+   "lang": "Python",
+   "desc": "️ 最好的网页抓取框架，从单次请求到大规模爬取全都能处理！别害羞，来加入：https://discord.gg/EMgGbDceNQ，并关注这里获取每日技巧：https://x.com/Scrapling_dev",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2024-10-13",
+   "archived": false
+  },
+  {
+   "name": "tt-a1i/archify",
+   "stars": 109106,
+   "lang": "JavaScript",
+   "desc": "把任何想法、计划或代码库变成交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 走查。一个适用于 Claude Code、Codex、Cursor 等的 Agent Skill",
+   "bucket": "content",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-15",
+   "archived": false
+  },
+  {
+   "name": "ruvnet/RuView",
+   "stars": 107184,
+   "lang": "Rust",
+   "desc": "π RuView 将普通 WiFi 信号转化为实时空间智能、生命体征监测和存在检测",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "security",
+    "frontend"
+   ],
+   "created": "2025-06-07",
+   "archived": false
+  },
+  {
+   "name": "NationalSecurityAgency/ghidra",
+   "stars": 102905,
+   "lang": "Java",
+   "desc": "Ghidra 是一个软件逆向工程（SRE）框架",
+   "bucket": "play",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "security"
+   ],
+   "created": "2019-03-01",
+   "archived": false
+  },
+  {
+   "name": "karpathy/autoresearch",
+   "stars": 102127,
+   "lang": "Python",
+   "desc": "让 AI agent 在单 GPU 上自动运行 nanochat 训练研究",
+   "bucket": "local",
+   "tags": [
+    "parallel"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-03-06",
+   "archived": false
+  },
+  {
+   "name": "OpenCut-app/OpenCut",
+   "stars": 100362,
+   "lang": "TypeScript",
+   "desc": "开源的 CapCut 替代方案",
+   "bucket": "replace",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2025-06-22",
+   "archived": false
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "stars": 100091,
+   "lang": "TypeScript",
+   "desc": "开源 AI 视频编辑器：剪辑你自己的素材，或用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 出品",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-10",
+   "archived": false
+  },
+  {
+   "name": "pingdotgg/t3code",
+   "stars": 98334,
+   "lang": "TypeScript",
+   "desc": "从任意电脑或手机控制 Claude Code、Codex 等工具的最佳方式",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-08",
+   "archived": false
+  },
+  {
+   "name": "odysseus-dev/odysseus",
+   "stars": 96397,
+   "lang": "Python",
+   "desc": "自托管 AI 工作空间",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-05-31",
+   "archived": false
+  },
+  {
+   "name": "Egonex-AI/Understand-Anything",
+   "stars": 96282,
+   "lang": "TypeScript",
+   "desc": "能教人的图胜过好看的图。把任何代码变成可探索、可搜索、可提问的交互式知识图谱。支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-15",
+   "archived": false
+  },
+  {
+   "name": "cheaper-inference/OmniRoute",
+   "stars": 93753,
+   "lang": "TypeScript",
+   "desc": "编码不停歇。免费 MIT AI 网关：一个端点，375 家提供商（150+ 免费），1,400+ 模型 Kimi、Claude、GPT、Gemini、GLM、DeepSeek、MiniMax。支持 Claude Code、Codex、Cursor、OpenCode、Cline 和 Copilot。配额感知的自动回退，RTK+Caveman 压缩节省 15-95% token，MCP/A2A，桌面端/PWA。由 900+ 贡献者构建",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-02-13",
+   "archived": false
+  },
+  {
+   "name": "koala73/worldmonitor",
+   "stars": 93632,
+   "lang": "TypeScript",
+   "desc": "开源实时全球情报仪表板、REST API 和 MCP 服务器",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-01-08",
+   "archived": false
+  },
+  {
+   "name": "bitcoin/bitcoin",
+   "stars": 92404,
+   "lang": "C++",
+   "desc": "比特币核心实现，跑节点看账本怎么转",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2010-12-19",
+   "archived": false
+  },
+  {
+   "name": "datawhalechina/hello-agents",
+   "stars": 89821,
+   "lang": "Python",
+   "desc": "《从零开始构建智能体》",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-09-07",
+   "archived": false
+  },
+  {
+   "name": "rtk-ai/rtk",
+   "stars": 89716,
+   "lang": "Rust",
+   "desc": "在常见开发命令上减少 60-90% LLM token 消耗的 CLI 代理。单个 Rust 二进制文件，零依赖",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-01-22",
+   "archived": false
+  },
+  {
+   "name": "career-ops-hq/career-ops",
+   "stars": 88146,
+   "lang": "JavaScript",
+   "desc": "开源 AI 求职代理与职位搜索工具：扫描招聘网站，在投递前按你的 CV 为每个职位打 1-5 分，定制 ATS 友好的简历和求职信，提供面试准备和申请跟踪。它帮你填写每份申请，你只需按下 Submit。可在 Codex、OpenCode 等 AI CLI 中本地运行，也可作为 Claude Code 插件使用",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-04",
+   "archived": false
+  },
+  {
+   "name": "666ghj/MiroFish",
+   "stars": 88137,
+   "lang": "Python",
+   "desc": "简洁通用的群体智能引擎，预测万物",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-11-26",
+   "archived": false
+  },
+  {
+   "name": "OpenMontageInc/OpenMontage",
+   "stars": 87238,
+   "lang": "Python",
+   "desc": "全球首个开源、智能体驱动的视频制作系统。12 条制作流水线、100+ 工具、700+ 智能体技能与制作知识文件。把你的 AI 编码助手变成完整的视频制作工作室",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-29",
+   "archived": false
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "stars": 86404,
+   "lang": "JavaScript",
+   "desc": "一个用于多阶段安全审计的编码智能体技能，产出经独立验证、机器可读的发现",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security"
+   ],
+   "created": "2026-06-18",
+   "archived": false
+  },
+  {
+   "name": "bytedance/deer-flow",
+   "stars": 86403,
+   "lang": "Python",
+   "desc": "开源的长周期 SuperAgent harness，能够研究、编码和创作。借助沙箱、记忆、工具、技能、子代理和消息网关，处理从数分钟到数小时的不同层级任务",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-05-07",
+   "archived": false
+  },
+  {
+   "name": "storytold/photocraft",
+   "stars": 84295,
+   "lang": "Rust",
+   "desc": "PhotoCraft：用纯 Rust 从零编写的开源照片编辑器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-09-30",
+   "archived": false
+  },
+  {
+   "name": "hugohe3/ppt-master",
+   "stars": 84195,
+   "lang": "Python",
+   "desc": "AI 把文档或主题变成真正的原生 PowerPoint 演示文稿",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-12-10",
+   "archived": false
+  },
+  {
+   "name": "ruvnet/ruflo",
+   "stars": 84193,
+   "lang": "TypeScript",
+   "desc": "最初的 agent harness。部署智能多智能体群体，协调自主工作流，构建对话式 AI 系统。具备自适应记忆、自学习智能、联邦、向量 RAG 集成，并原生集成 Claude Code / Codex / Hermes 等众多工具",
+   "bucket": "parallel",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-06-02",
+   "archived": false
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "stars": 83914,
+   "lang": "Python",
+   "desc": "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 和网页研究任意话题，再综合出有依据的摘要",
+   "bucket": "hands",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-23",
+   "archived": false
+  },
+  {
+   "name": "unslothai/unsloth",
+   "stars": 83828,
+   "lang": "Python",
+   "desc": "本地跑模型和微调的界面，支持 GGUF、MLX",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2023-11-29",
+   "archived": false
+  },
+  {
+   "name": "rohitg00/ai-engineering-from-scratch",
+   "stars": 83112,
+   "lang": "Python",
+   "desc": "学习 AI 工程！学会它，构建它，为他人交付",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2026-03-18",
+   "archived": false
+  },
+  {
+   "name": "toeverything/AFFiNE",
+   "stars": 82427,
+   "lang": "TypeScript",
+   "desc": "不止有 Notion 和 Miro。AFFiNE（读音 [ə‘fain]）是新一代知识库，将规划、整理和创作融为一体。隐私优先、开源、可定制、开箱即用",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2022-07-31",
+   "archived": false
+  },
+  {
+   "name": "headroomlabs-ai/headroom",
+   "stars": 81989,
+   "lang": "Python",
+   "desc": "在工具输出、日志、文件和 RAG 分块到达 LLM 之前进行压缩。编码智能体减少 20% token，JSON 减少 60-95% token，答案不变。提供库、代理和 MCP server",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-07",
+   "archived": false
+  },
+  {
+   "name": "cathrynlavery/diagram-design",
+   "stars": 81758,
+   "lang": "HTML",
+   "desc": "面向 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑级图表设计。52 种图表类型。自包含 HTML + SVG。没有阴影，没有 Mermaid 的粗糙拼凑",
+   "bucket": "content",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-04-16",
+   "archived": false
+  },
+  {
+   "name": "shareAI-lab/learn-claude-code",
+   "stars": 81616,
+   "lang": "Python",
+   "desc": "从零搭一个 nano 版 Claude Code",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-06-29",
+   "archived": false
+  },
+  {
+   "name": "ComposioHQ/awesome-claude-skills",
+   "stars": 81547,
+   "lang": "Python",
+   "desc": "精选的 Claude Skills、资源和工具列表，用于定制 Claude AI 工作流",
+   "bucket": "learn",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-10-17",
+   "archived": false
+  },
+  {
+   "name": "usestrix/strix",
+   "stars": 80186,
+   "lang": "Python",
+   "desc": "开源 AI 渗透测试工具，发现并修复你应用的漏洞",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2025-08-05",
+   "archived": false
+  },
+  {
+   "name": "colbymchenry/codegraph",
+   "stars": 80127,
+   "lang": "TypeScript",
+   "desc": "预索引的代码知识图谱，随代码变更自动同步，适用于 Claude Code、Codex、Gemini、Cursor、OpenCode、AntiGravity、Kiro、CoPilot 和 Hermes Agent",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-01-18",
+   "archived": false
+  },
+  {
+   "name": "blader/humanizer",
+   "stars": 80004,
+   "lang": "Python",
+   "desc": "从文本中去除 AI 生成写作痕迹的 Agent skill",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-18",
+   "archived": false
+  },
+  {
+   "name": "elastic/elasticsearch",
+   "stars": 79467,
+   "lang": "Java",
+   "desc": "分布式搜索与分析引擎",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2010-02-08",
+   "archived": false
+  },
+  {
+   "name": "eternity4719/HowToLiveBetter",
+   "stars": 79101,
+   "lang": "HTML",
+   "desc": "高性价比人生指南：长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-09-07",
+   "archived": false
+  },
+  {
+   "name": "Alishahryar1/free-claude-code",
+   "stars": 79053,
+   "lang": "Python",
+   "desc": "在终端、应用、IDE 或手机上免费使用 Claude Code、Codex、Antigravity、VSCode、Pi 和 OpenCode（另有 6 个 harness），享 13 亿+ 免费 token；现在还可通过浏览器原生会话在浏览器中使用，支持多 harness + 多模型，类似 OpenClaw（支持语音，且符合 ToS）",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-01-28",
+   "archived": false
+  },
+  {
+   "name": "ZhuLinsen/daily_stock_analysis",
+   "stars": 77248,
+   "lang": "Python",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-10",
+   "archived": false
+  },
+  {
+   "name": "Fission-AI/OpenSpec",
+   "stars": 76975,
+   "lang": "TypeScript",
+   "desc": "面向 AI 编码助手的规格驱动开发（SDD）",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2025-08-05",
+   "archived": false
+  },
+  {
+   "name": "ai-job-search-dev/ai-job-search",
+   "stars": 75751,
+   "lang": "Python",
+   "desc": "在你的机器上运行的求职流程。基于 Claude Code 构建的 AI 求职框架：评估职位、定制简历、撰写求职信、准备面试。Fork 下来就能完全拥有",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2026-03-18",
+   "archived": false
+  },
+  {
+   "name": "jingyaogong/minimind",
+   "stars": 75415,
+   "lang": "Python",
+   "desc": "两小时从 0 训出你的 64M 大模型",
+   "bucket": "learn",
+   "tags": [
+    "local"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2024-07-27",
+   "archived": false
+  },
+  {
+   "name": "asgeirtj/system_prompts_leaks",
+   "stars": 74572,
+   "lang": "Python",
+   "desc": "ChatGPT、Claude、Gemini 等泄露的系统提示词。每个热门聊天机器人完整的隐藏系统提示词，涵盖 2025 年 5 月以来的每个版本。还包括 Anthropic Claude Code、OpenAI Codex、Google Antigravity、xAI Grok、Meta Muse、Moonshot Kimi、Alibaba Qwen、Z.ai GLM ZCode、MiniMax、Cursor、Perplexity、DeepSeek 等 30+ 个。每日更新",
+   "bucket": "learn",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-05-03",
+   "archived": false
+  },
+  {
+   "name": "HKUDS/CLI-Anything",
+   "stars": 73004,
+   "lang": "Python",
+   "desc": "CLI-Anything：让所有软件都成为 Agent 原生",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-03-08",
+   "archived": false
+  },
+  {
+   "name": "hindsightai/hindsight",
+   "stars": 72058,
+   "lang": "Python",
+   "desc": "Hindsight：会学习的 Agent 记忆",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-10-30",
+   "archived": false
+  },
+  {
+   "name": "vectorize-io/hindsight",
+   "stars": 64194,
+   "lang": "Python",
+   "desc": "Hindsight：会学习的 Agent 记忆",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-10-30",
+   "archived": false
+  },
+  {
+   "name": "microsoft/AI-For-Beginners",
+   "stars": 71768,
+   "lang": "Jupyter Notebook",
+   "desc": "12 周、24 节课，人人可学的 AI！",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2021-03-03",
+   "archived": false
+  },
+  {
+   "name": "code-yeongyu/oh-my-openagent",
+   "stars": 71503,
+   "lang": "TypeScript",
+   "desc": "OmO：只需在提示词中加上 mass ulw 关键词，你就能成为图工程的大师",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2025-12-03",
+   "archived": false
+  },
+  {
+   "name": "shanraisshan/claude-code-best-practice",
+   "stars": 69845,
+   "lang": "HTML",
+   "desc": "从氛围编程到 agentic engineering",
+   "bucket": "craft",
+   "tags": [
+    "learn"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-10-31",
+   "archived": false
+  },
+  {
+   "name": "Nutlope/hallmark",
+   "stars": 69813,
+   "lang": "CSS",
+   "desc": "面向 Claude Code、Cursor 和 Codex 的反 AI 垃圾设计 skill",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-04-27",
+   "archived": false
+  },
+  {
+   "name": "bilawalsidhu/gods-eye-view",
+   "stars": 69159,
+   "lang": "JavaScript",
+   "desc": "上帝视角：浏览器里的间谍卫星模拟器，只不过数据是真实的。在逼真的 3D 地球上提供实时开源空间情报。官网：godseyeview.ai",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-06-22",
+   "archived": false
+  },
+  {
+   "name": "prometheus/prometheus",
+   "stars": 68461,
+   "lang": "Go",
+   "desc": "监控和时序数据库，自建服务的标配",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "infra"
+   ],
+   "created": "2012-11-24",
+   "archived": false
+  },
+  {
+   "name": "HKUDS/DeepTutor",
+   "stars": 67095,
+   "lang": "Python",
+   "desc": "DeepTutor：终身个性化辅导。https://deeptutor.info/",
+   "bucket": "learn",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-12-28",
+   "archived": false
+  },
+  {
+   "name": "warpdotdev/warp",
+   "stars": 66312,
+   "lang": "Rust",
+   "desc": "Warp 是一个 agentic 开发环境，诞生于终端",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2021-07-08",
+   "archived": false
+  },
+  {
+   "name": "ayghri/i-have-adhd",
+   "stars": 66236,
+   "lang": "Python",
+   "desc": "一个让编程 agent 不再把答案埋在废话里的 skill，输出对 ADHD 友好",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-05-13",
+   "archived": false
+  },
+  {
+   "name": "coreyhaines31/marketingskills",
+   "stars": 66000,
+   "lang": "JavaScript",
+   "desc": "面向 Claude Code 和 AI agent 的营销技能：CRO、文案写作、SEO、分析和增长工程",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-01-15",
+   "archived": false
+  },
+  {
+   "name": "emilkowalski/skills",
+   "stars": 65015,
+   "lang": "Markdown",
+   "desc": "面向设计师和工程师的 Skills",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-03-16",
+   "archived": false
+  },
+  {
+   "name": "tashfeenahmed/freellmapi",
+   "stars": 64989,
+   "lang": "TypeScript",
+   "desc": "每月 101 亿 tokens。87 个免费 LLM 提供商。1,313 个免费模型端点。全部统一在一个 /v1 端点之后，并支持任意自定义的 OpenAI 兼容端点。智能路由、自动故障转移、密钥加密。仅供个人实验使用",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-21",
+   "archived": false
+  },
+  {
+   "name": "Gathin23/cleanyourtv",
+   "stars": 64498,
+   "lang": "Python",
+   "desc": "通过 Wi-Fi 精简任意 Android TV 或 Google TV，获得 Apple TV 风格的首页",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-10-17",
+   "archived": false
+  },
+  {
+   "name": "boykopovar/AnyPS5",
+   "stars": 63913,
+   "lang": "C++",
+   "desc": "将 PS5 可执行文件自动移植到 Linux 和 Windows 的工具",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-08-03",
+   "archived": false
+  },
+  {
+   "name": "jamiepine/voicebox",
+   "stars": 62724,
+   "lang": "Python",
+   "desc": "开源 AI 语音工作室。克隆、听写、创作",
+   "bucket": "content",
+   "tags": [
+    "replace",
+    "local"
+   ],
+   "themes": [
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-01-25",
+   "archived": false
+  },
+  {
+   "name": "1c7/chinese-independent-developer",
+   "stars": 62688,
+   "lang": "",
+   "desc": "‍‍‍‍‍中国独立开发者项目列表",
+   "bucket": "learn",
+   "tags": [
+    "money"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2017-09-21",
+   "archived": false
+  },
+  {
+   "name": "ChromeDevTools/chrome-devtools-mcp",
+   "stars": 62429,
+   "lang": "TypeScript",
+   "desc": "面向编码 agent 的 Chrome DevTools",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-09-11",
+   "archived": false
+  },
+  {
+   "name": "Niko1221/Strata",
+   "stars": 61751,
+   "lang": "C++",
+   "desc": "在任意消费级硬件上运行 Qwen3.8-Flash-Next：Windows / Linux 一键安装。Strata 推理引擎，在 localhost 提供 OpenAI/Anthropic API，可选图像输入",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-09-24",
+   "archived": false
+  },
+  {
+   "name": "bojieli/ai-agent-book",
+   "stars": 61408,
+   "lang": "Python",
+   "desc": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2025-09-09",
+   "archived": false
+  },
+  {
+   "name": "MemPalace/mempalace",
+   "stars": 60927,
+   "lang": "Python",
+   "desc": "基准测试表现最好的开源 AI 记忆系统。而且免费",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-05",
+   "archived": false
+  },
+  {
+   "name": "Imbad0202/academic-research-skills",
+   "stars": 60562,
+   "lang": "Python",
+   "desc": "Claude Code 的学术研究 Skills：研究 → 写作 → 评审 → 修订 → 定稿",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-26",
+   "archived": false
+  },
+  {
+   "name": "multica-ai/multica",
+   "stars": 60261,
+   "lang": "Go",
+   "desc": "人与 AI 编码 agent 作为队友协作的共享任务看板。源码可见，可自托管",
+   "bucket": "parallel",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-01-13",
+   "archived": false
+  },
+  {
+   "name": "K-Dense-AI/scientific-agent-skills",
+   "stars": 59938,
+   "lang": "Python",
+   "desc": "把任何 AI agent 变成 AI 科学家。科学领域排名第一的 Agent Skills 库，全球 250,000+ 科学家在使用。177 个开箱即用、经过验证的 skills，外加 100+ 个科学数据库，覆盖生物学、化学、医学和药物研发。兼容 Cursor、Claude Code、Codex、Pi、Antigravity 以及开放的 Agent Skills 标准",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2025-10-19",
+   "archived": false
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "stars": 59315,
+   "lang": "Go",
+   "desc": "安全、快速、高效，在阿里巴巴的规模下久经考验。混合架构的代码审查工具：确定性流水线 + LLM Agent，精确到行级的评论，内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-05-18",
+   "archived": false
+  },
+  {
+   "name": "Yuan1z0825/nature-skills",
+   "stars": 57021,
+   "lang": "Python",
+   "desc": "符合 Nature 论文学术表达与科研绘图要求的 Skill",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-04-24",
+   "archived": false
+  },
+  {
+   "name": "obsidianmd/obsidian-skills",
+   "stars": 56154,
+   "lang": "Shell",
+   "desc": "教会你的 agent 使用 Obsidian 以及 Markdown、Bases、JSON Canvas 等开放格式",
+   "bucket": "memory",
+   "tags": [
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-01-02",
+   "archived": false
+  },
+  {
+   "name": "JustVugg/colibri",
+   "stars": 56127,
+   "lang": "C",
+   "desc": "面向前沿 MoE 模型的分层推理引擎：热专家放在 GPU（CUDA、Vulkan），温专家放在内存，冷专家从 NVMe 流式读取。用 C 编写，运行在你已有的硬件上",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-07-01",
+   "archived": false
+  },
+  {
+   "name": "herdrdev/herdr",
+   "stars": 55302,
+   "lang": "Rust",
+   "desc": "你的编码 agents 所运行的运行时",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-03-27",
+   "archived": false
+  },
+  {
+   "name": "lukasz-madon/awesome-remote-job",
+   "stars": 54703,
+   "lang": "",
+   "desc": "远程工作和相关资源清单",
+   "bucket": "money",
+   "tags": [
+    "learn"
+   ],
+   "themes": [
+    "learning"
+   ],
+   "created": "2015-01-02",
+   "archived": false
+  },
+  {
+   "name": "elder-plinius/CL4R1T4S",
+   "stars": 54070,
+   "lang": "",
+   "desc": "泄露的 CHATGPT、CLAUDE、GEMINI、GROK、PERPLEXITY、CURSOR、LOVABLE、REPLIT 等系统提示词！",
+   "bucket": "learn",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-03-04",
+   "archived": false
+  },
+  {
+   "name": "KeygraphHQ/shannon",
+   "stars": 53305,
+   "lang": "TypeScript",
+   "desc": "AI 渗透测试，每次发现都带证据",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "security",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-09-27",
+   "archived": false
+  },
+  {
+   "name": "prettier/prettier",
+   "stars": 52764,
+   "lang": "JavaScript",
+   "desc": "代码格式化，把全队的风格统一掉",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "frontend",
+    "devtools"
+   ],
+   "created": "2016-11-29",
+   "archived": false
+  },
+  {
+   "name": "apple/container",
+   "stars": 52322,
+   "lang": "Swift",
+   "desc": "在 Mac 上使用轻量级虚拟机创建并运行 Linux 容器的工具。用 Swift 编写，针对 Apple silicon 优化",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2025-05-30",
+   "archived": false
+  },
+  {
+   "name": "storytold/craft-anything",
+   "stars": 52163,
+   "lang": "Rust",
+   "desc": "先搞懂任何软件怎么工作，再自己造一个",
+   "bucket": "learn",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-10-31",
+   "archived": false
+  },
+  {
+   "name": "DeusData/codebase-memory-mcp",
+   "stars": 49956,
+   "lang": "C",
+   "desc": "面向开发者和 AI agent 的本地代码智能。将代码、文档和基础设施连接成一个持久图谱，并提供 CBM Lens、MCP 工具、agent 集成和感知变更的测试选择",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-02-24",
+   "archived": false
+  },
+  {
+   "name": "ccch1mneyyy/dsh-Go",
+   "stars": 49950,
+   "lang": "Dart",
+   "desc": "DeepSeek Harness 装进手机，还能遥控电脑",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-10-25",
+   "archived": false
+  },
+  {
+   "name": "anthropics/claude-plugins-official",
+   "stars": 49736,
+   "lang": "Python",
+   "desc": "由 Anthropic 官方管理的高质量 Claude Code Plugins 目录",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-11-20",
+   "archived": false
+  },
+  {
+   "name": "shiyu-coder/Kronos",
+   "stars": 49018,
+   "lang": "Python",
+   "desc": "金融市场的语言基础模型",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2025-07-01",
+   "archived": false
+  },
+  {
+   "name": "omacom/omarchy",
+   "stars": 48510,
+   "lang": "Shell",
+   "desc": "美观、现代且有主见的 Linux",
+   "bucket": "replace",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2025-06-01",
+   "archived": false
+  },
+  {
+   "name": "yetone/magpie",
+   "stars": 48178,
+   "lang": "Go",
+   "desc": "汇集你付费的所有套餐",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-09-23",
+   "archived": false
+  },
+  {
+   "name": "ifixai-ai/iFixAi",
+   "stars": 47508,
+   "lang": "Python",
+   "desc": "AI Agent 独立审计。可由人工或 Agent 自身运行，回答 AI Agent 经济中最关键的问题：Agent 是否在做它该做的事？借助 iFixAi，不到 120 秒就能得到答案",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-04-27",
+   "archived": false
+  },
+  {
+   "name": "THU-MAIC/OpenMAIC",
+   "stars": 47069,
+   "lang": "TypeScript",
+   "desc": "开放多智能体互动课堂",
+   "bucket": "learn",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools",
+    "learning"
+   ],
+   "created": "2026-03-11",
+   "archived": false
+  },
+  {
+   "name": "p-e-w/heretic",
+   "stars": 46480,
+   "lang": "Python",
+   "desc": "不改训练就删审查、压废话、降谄媚",
+   "bucket": "play",
+   "tags": [
+    "local"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2025-09-21",
+   "archived": false
+  },
+  {
+   "name": "zhaoxuya520/reverse-skill",
+   "stars": 46152,
+   "lang": "PowerShell",
+   "desc": "逆向工程 / 授权渗透测试 / 安全研究技能路由包：AI 自动路由 + 按需自举工具链 + 自进化经验库，支持 Claude Code、Kiro、Cursor、Cline 等 AI 编程客户端",
+   "bucket": "play",
+   "tags": [
+    "security",
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-05-13",
+   "archived": false
+  },
+  {
+   "name": "storytold/artcraft",
+   "stars": 43582,
+   "lang": "Rust",
+   "desc": "ArtCraft 是面向艺术家、设计师和电影制作人的专注创作引擎",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2022-03-31",
+   "archived": false
+  },
+  {
+   "name": "hmjz100/LinkSwift",
+   "stars": 43280,
+   "lang": "JavaScript",
+   "desc": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改，支持百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2022-08-10",
+   "archived": false
+  },
+  {
+   "name": "tinyhumansai/openhuman",
+   "stars": 43149,
+   "lang": "Rust",
+   "desc": "最快、最省钱、最高效的开源 agent harness。在一台 10 美元的 VPS 上运行 500 多个 agent",
+   "bucket": "save-money",
+   "tags": [
+    "parallel"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-18",
+   "archived": false
+  },
+  {
+   "name": "lfnovo/open-notebook",
+   "stars": 42806,
+   "lang": "TypeScript",
+   "desc": "Notebook LM 的开源实现，更灵活、功能更丰富",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "learning"
+   ],
+   "created": "2024-10-21",
+   "archived": false
+  },
+  {
+   "name": "gitroomhq/postiz-app",
+   "stars": 42558,
+   "lang": "TypeScript",
+   "desc": "终极智能体社交媒体排期工具",
+   "bucket": "content",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "infra"
+   ],
+   "created": "2023-07-08",
+   "archived": false
+  },
+  {
+   "name": "anthropics/financial-services",
+   "stars": 41819,
+   "lang": "Python",
+   "desc": "Anthropic 面向银行、研究和财富管理领域的 Claude 参考 agent、技能与数据连接器",
+   "bucket": "expertise",
+   "tags": [
+    "money"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-02-23",
+   "archived": false
+  },
+  {
+   "name": "codewhale-hq/Codewhale",
+   "stars": 41248,
+   "lang": "Rust",
+   "desc": "面向终端、Web 和桌面的开源 Rust 编码 agent。支持任意模型、多 agent 集群、MCP 与插件、操作系统沙箱和会话回执",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-01-19",
+   "archived": false
+  },
+  {
+   "name": "virgiliojr94/book-to-skill",
+   "stars": 40270,
+   "lang": "Python",
+   "desc": "把任意技术书籍 PDF 变成 Claude Code skill",
+   "bucket": "memory",
+   "tags": [
+    "learn"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2026-05-01",
+   "archived": false
+  },
+  {
+   "name": "AlexsJones/llmfit",
+   "stars": 40116,
+   "lang": "Rust",
+   "desc": "一条命令告诉你哪些模型能在你机器上跑",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-02-15",
+   "archived": false
+  },
+  {
+   "name": "HKUDS/Vibe-Trading",
+   "stars": 40003,
+   "lang": "Python",
+   "desc": "Vibe-Trading：你的个人交易 Agent",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-01",
+   "archived": false
+  },
+  {
+   "name": "BaaRai/ARTEX",
+   "stars": 39433,
+   "lang": "Go",
+   "desc": "全自主渗透测试，自托管、证据先行",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-10-08",
+   "archived": false
+  },
+  {
+   "name": "Tencent/WeKnora",
+   "stars": 39404,
+   "lang": "Go",
+   "desc": "开源 LLM 知识平台：把原始文档变成可查询的 RAG、自主推理 agent 和自维护 Wiki",
+   "bucket": "memory",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-07-22",
+   "archived": false
+  },
+  {
+   "name": "mksglu/context-mode",
+   "stars": 38840,
+   "lang": "JavaScript",
+   "desc": "把工具输出挡在上下文外，存本地按需查",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-02-23",
+   "archived": false
+  },
+  {
+   "name": "agentscope-ai/QwenPaw",
+   "stars": 38748,
+   "lang": "Python",
+   "desc": "你的个人 AI 助手；安装简单，可部署在自己的机器或云端；支持多种聊天应用，能力易于扩展",
+   "bucket": "parallel",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-24",
+   "archived": false
+  },
+  {
+   "name": "vorssaint/vorssaint-utils",
+   "stars": 38627,
+   "lang": "Swift",
+   "desc": "免费开源的 macOS 菜单栏工具集",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "frontend"
+   ],
+   "created": "2026-06-12",
+   "archived": false
+  },
+  {
+   "name": "webadderallorg/Recordly",
+   "stars": 38372,
+   "lang": "TypeScript",
+   "desc": "无需剪辑技能即可制作精美的演示视频。支持 Mac/Windows/Linux",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-03-12",
+   "archived": false
+  },
+  {
+   "name": "block/buzz",
+   "stars": 38073,
+   "lang": "Rust",
+   "desc": "一个群体智能通信平台",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-03-06",
+   "archived": false
+  },
+  {
+   "name": "anywhere-labs/dsh-desktop",
+   "stars": 37617,
+   "lang": "TypeScript",
+   "desc": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-08-13",
+   "archived": false
+  },
+  {
+   "name": "mukul975/Anthropic-Cybersecurity-Skills",
+   "stars": 37486,
+   "lang": "Python",
+   "desc": "面向 AI agent 的 817 项结构化网络安全技能 · 映射到 6 大框架：MITRE ATT&CK、NIST CSF 2.0、MITRE ATLAS、D3FEND、NIST AI RMF 和 MITRE F3（Fight Fraud）· 遵循 agentskills.io 标准 · 适用于 Claude Code、GitHub Copilot、Codex CLI、Cursor、Gemini CLI 及 20 多个平台 · 覆盖 29 个安全领域 · Apache 2.0",
+   "bucket": "expertise",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-02-25",
+   "archived": false
+  },
+  {
+   "name": "freestylefly/awesome-gpt-image-2",
+   "stars": 36626,
+   "lang": "JavaScript",
+   "desc": "GPT-Image 提示词与案例库，530 多个案例",
+   "bucket": "content",
+   "tags": [
+    "learn"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2026-04-25",
+   "archived": false
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "stars": 36474,
+   "lang": "Python",
+   "desc": "用于漏洞挖掘和外部红队工作的 Claude Code 技能包",
+   "bucket": "play",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-05-05",
+   "archived": false
+  },
+  {
+   "name": "NandhaKishorM/laya",
+   "stars": 36326,
+   "lang": "Python",
+   "desc": "非自回归 System 1 决策引擎。单次前向传播即可对任意文本做出类型化的选择、打分和是/否决策，支持 100+ 种语言，并配有按请求选择正确检查点的路由器",
+   "bucket": "local",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-09-18",
+   "archived": false
+  },
+  {
+   "name": "meta/astryx",
+   "stars": 36098,
+   "lang": "TypeScript",
+   "desc": "一个完全可定制且面向 agent 的开源设计系统",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "frontend"
+   ],
+   "created": "2026-01-09",
+   "archived": false
+  },
+  {
+   "name": "CloakHQ/CloakBrowser",
+   "stars": 35833,
+   "lang": "Python",
+   "desc": "能通过所有机器人检测测试的隐身 Chromium。可直接替换 Playwright，带有源码级指纹补丁。已通过 50+ 项测试",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-02-22",
+   "archived": false
+  },
+  {
+   "name": "KnifeLemon/Filee",
+   "stars": 35793,
+   "lang": "C#",
+   "desc": "免费、开源的文件转换器。拖放即可离线转换 263 种格式",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools",
+    "learning"
+   ],
+   "created": "2026-09-29",
+   "archived": false
+  },
+  {
+   "name": "nginx/nginx",
+   "stars": 34385,
+   "lang": "C",
+   "desc": "NGINX 官方开源仓库",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "security"
+   ],
+   "created": "2015-06-23",
+   "archived": false
+  },
+  {
+   "name": "iOfficeAI/OfficeCLI",
+   "stars": 33999,
+   "lang": "C#",
+   "desc": "OfficeCLI 是首个也是最好的专为 AI agent 打造的 Office 套件，可读取、编辑和自动化 Word、Excel 和 PowerPoint 文件。免费、开源、单一二进制文件，无需安装 Office",
+   "bucket": "hands",
+   "tags": [
+    "replace"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-15",
+   "archived": false
+  },
+  {
+   "name": "Infisical/infisical",
+   "stars": 33996,
+   "lang": "TypeScript",
+   "desc": "密钥、证书、访问权限统一管",
+   "bucket": "craft",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2022-08-05",
+   "archived": false
+  },
+  {
+   "name": "BigPizzaV3/CodexPlusPlus",
+   "stars": 33651,
+   "lang": "Rust",
+   "desc": "一个 CodexApp 的增强工具，致力于让 Codex 和其他 AI Agent 更好用、更舒适",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-05-06",
+   "archived": false
+  },
+  {
+   "name": "baidu/Unlimited-OCR",
+   "stars": 33490,
+   "lang": "Python",
+   "desc": "Unlimited OCR Works：迎接单次长程解析时代",
+   "bucket": "hands",
+   "tags": [
+    "memory"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-06-18",
+   "archived": false
+  },
+  {
+   "name": "Zackriya-Solutions/meetily",
+   "stars": 33466,
+   "lang": "Rust",
+   "desc": "隐私优先的 Windows、macOS 和 Linux AI 会议笔记工具。免费、开源（MIT）。设备端 Whisper/Parakeet 转录和说话人分离，无需会议机器人。Granola、Otter 和 Fireflies 的开源替代品。https://meetily.ai",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2024-12-26",
+   "archived": false
+  },
+  {
+   "name": "decolua/9router",
+   "stars": 33406,
+   "lang": "JavaScript",
+   "desc": "无限免费 AI 编程。通过 40+ 提供商将 Claude Code、Codex、Cursor、Cline、Copilot、Antigravity 连接到免费的 Claude/GPT/Gemini。自动回退，RTK 节省 40% token，永不触及限制",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-01-05",
+   "archived": false
+  },
+  {
+   "name": "jackwener/OpenCLI",
+   "stars": 33304,
+   "lang": "JavaScript",
+   "desc": "把任意网站变成命令行，170 多个内置",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-14",
+   "archived": false
+  },
+  {
+   "name": "hypit-ai/hypit",
+   "stars": 33163,
+   "lang": "TypeScript",
+   "desc": "用 AI agent 克隆任何爆款视频。不只是脚本，而是整个工作流：换脸、换词、换 B-roll，一条命令产出 100 个变体，收获你的 1 亿播放量",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-07-29",
+   "archived": false
+  },
+  {
+   "name": "dream-num/univer",
+   "stars": 32519,
+   "lang": "TypeScript",
+   "desc": "用 Univer Office SDK 构建你自己的 AI 办公套件。将编辑、计算、协作和文件处理能力带入你的产品，服务于人和 AI agent。基于可扩展的开源核心构建",
+   "bucket": "hands",
+   "tags": [
+    "infra"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2022-09-29",
+   "archived": false
+  },
+  {
+   "name": "milind-soni/OpenMausBot",
+   "stars": 32105,
+   "lang": "TypeScript",
+   "desc": "开源版 Grok Bot，每个 bot 一台虚拟机",
+   "bucket": "parallel",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2026-08-11",
+   "archived": false
+  },
+  {
+   "name": "TencentCloud/TencentDB-Agent-Memory",
+   "stars": 31473,
+   "lang": "TypeScript",
+   "desc": "TencentDB Agent Memory 是面向 AI Agent 的团队级记忆中枢",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-07",
+   "archived": false
+  },
+  {
+   "name": "wheresryan22/anatomy",
+   "stars": 31340,
+   "lang": "JavaScript",
+   "desc": "一个用于创建真实机器和复杂系统的精细交互式等距插图的 agent 技能。生成精美的 SVG，可选 WebGL 着色器和 3D 效果",
+   "bucket": "content",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-10-08",
+   "archived": false
+  },
+  {
+   "name": "rohitg00/agentmemory",
+   "stars": 30901,
+   "lang": "TypeScript",
+   "desc": "基于真实世界基准的 #1 面向 AI 编程 agent 的持久记忆",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-25",
+   "archived": false
+  },
+  {
+   "name": "ATH-MaaS/Pixelle-Video",
+   "stars": 30878,
+   "lang": "Python",
+   "desc": "AI 全自动短视频引擎",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "frontend",
+    "devtools"
+   ],
+   "created": "2025-11-07",
+   "archived": false
+  },
+  {
+   "name": "helm/helm",
+   "stars": 30785,
+   "lang": "Go",
+   "desc": "Kubernetes 的包管理器",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "infra"
+   ],
+   "created": "2015-10-06",
+   "archived": false
+  },
+  {
+   "name": "GoogleChrome/modern-web-guidance",
+   "stars": 30432,
+   "lang": "",
+   "desc": "让编码 agent 跟上最新的 Web 最佳实践",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-03-23",
+   "archived": false
+  },
+  {
+   "name": "guillaumemeyer/watermarks-remover",
+   "stars": 30346,
+   "lang": "Python",
+   "desc": "一款隐私优先的应用，可从你拥有的内容中去除 AI 水印",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-08-11",
+   "archived": false
+  },
+  {
+   "name": "goharbor/harbor",
+   "stars": 30112,
+   "lang": "Go",
+   "desc": "容器镜像仓库，CNCF 毕业项目",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "security",
+    "infra"
+   ],
+   "created": "2016-01-28",
+   "archived": false
+  },
+  {
+   "name": "grafana/loki",
+   "stars": 29584,
+   "lang": "Go",
+   "desc": "像 Prometheus，但管的是日志",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2018-04-16",
+   "archived": false
+  },
+  {
+   "name": "NVIDIA/SkillSpector",
+   "stars": 29584,
+   "lang": "Python",
+   "desc": "面向 AI agent skills 的安全扫描器。在安装前检测 Claude Code、Codex 和 MCP skills 中的漏洞、恶意模式、安全风险、提示注入、数据外泄和供应链风险",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-03-21",
+   "archived": false
+  },
+  {
+   "name": "heydamir/unslop",
+   "stars": 29577,
+   "lang": "JavaScript",
+   "desc": "把一眼 AI 的界面改成设计过的样子",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-10-29",
+   "archived": false
+  },
+  {
+   "name": "lemomo-ai/lemo-opuscar",
+   "stars": 29012,
+   "lang": "JavaScript",
+   "desc": "99 种用代码实现的电影风格，给 Claude Code 用",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-09-26",
+   "archived": false
+  },
+  {
+   "name": "vercel-labs/agent-desktop",
+   "stars": 28888,
+   "lang": "Rust",
+   "desc": "给 agent 用的电脑操作 CLI",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "devtools",
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-02-19",
+   "archived": false
+  },
+  {
+   "name": "phuryn/pm-skills",
+   "stars": 28725,
+   "lang": "",
+   "desc": "PM Skills Marketplace：100+ 个 agent 技能、命令和插件",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-03-01",
+   "archived": false
+  },
+  {
+   "name": "google-research/harness2",
+   "stars": 28331,
+   "lang": "Python",
+   "desc": "Google Research 用于自动改进 agent harness 的框架：提示词、工具、记忆和技能",
+   "bucket": "parallel",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-10-06",
+   "archived": false
+  },
+  {
+   "name": "xai-org/grok-build",
+   "stars": 28256,
+   "lang": "Rust",
+   "desc": "SpaceXAI 的编码 agent harness 和 TUI。全屏、支持鼠标交互、可扩展",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-07-14",
+   "archived": false
+  },
+  {
+   "name": "deepseek-ai/DeepInfer",
+   "stars": 28014,
+   "lang": "Python",
+   "desc": "DeepInfer：面向 DeepSeek 模型的高性能、大规模推理框架",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-10-16",
+   "archived": false
+  },
+  {
+   "name": "togg53192-cmd/jailbreaks",
+   "stars": 27581,
+   "lang": "",
+   "desc": "一个越狱提示词清单",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-06-18",
+   "archived": false
+  },
+  {
+   "name": "google/elephant-goldfish-model",
+   "stars": 26957,
+   "lang": "Python",
+   "desc": "用 agent 做软件设计和评审的插件",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-09-13",
+   "archived": false
+  },
+  {
+   "name": "awesome-dsh-plugin/awesome-dsh-plugin",
+   "stars": 26583,
+   "lang": "JavaScript",
+   "desc": "DeepSeek Harness（dsh）插件精选列表",
+   "bucket": "learn",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "learning"
+   ],
+   "created": "2026-08-13",
+   "archived": false
+  },
+  {
+   "name": "DuarteSantos8/openGym",
+   "stars": 26452,
+   "lang": "JavaScript",
+   "desc": "开源健身与自重训练记录应用，现已上架 App Store（iPhone + Apple Watch）并提供 Android APK。制定训练计划、记录训练、查看锻炼到的肌群，支持从 Strong/Hevy/FitNotes 导入。可自托管，也可仅在手机上使用",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "frontend",
+    "infra"
+   ],
+   "created": "2026-07-18",
+   "archived": false
+  },
+  {
+   "name": "rancher/rancher",
+   "stars": 26418,
+   "lang": "Go",
+   "desc": "完整的容器管理平台，不想手搓 yaml 就用",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "infra"
+   ],
+   "created": "2014-11-07",
+   "archived": false
+  },
+  {
+   "name": "jub0t/Concat",
+   "stars": 26327,
+   "lang": "Rust",
+   "desc": "开源 CapCut，Rust 写的还带 MCP",
+   "bucket": "replace",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-08-25",
+   "archived": false
+  },
+  {
+   "name": "jundot/omlx",
+   "stars": 25647,
+   "lang": "Python",
+   "desc": "Apple Silicon 推理服务，支持并发和 SSD 缓存",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-02-13",
+   "archived": false
+  },
+  {
+   "name": "deepseek-ai/dsh-superagent-prototype",
+   "stars": 25452,
+   "lang": "TypeScript",
+   "desc": "往更自主的 agent 系统走的一步",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-10-31",
+   "archived": false
+  },
+  {
+   "name": "lexmount/moli",
+   "stars": 25132,
+   "lang": "Rust",
+   "desc": "最适合 AI agent 的无头浏览器。轻量、快速、高兼容性。使用 Rust 构建",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-08-10",
+   "archived": false
+  },
+  {
+   "name": "browser-use/jev-ultrafast",
+   "stars": 25033,
+   "lang": "Python",
+   "desc": "最快、最便宜的 web agent",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-09-16",
+   "archived": false
+  },
+  {
+   "name": "antirez/ds4",
+   "stars": 24584,
+   "lang": "C",
+   "desc": "面向 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 PRO 本地推理引擎",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-05-06",
+   "archived": false
+  },
+  {
+   "name": "Droid-Deck/DroidDeck",
+   "stars": 24574,
+   "lang": "Kotlin",
+   "desc": "DroidDeck 将 SteamOS 体验带到 Android",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-09-24",
+   "archived": false
+  },
+  {
+   "name": "hasaneyldrm/exercises-dataset",
+   "stars": 24460,
+   "lang": "HTML",
+   "desc": "包含 1,324 个动作的健身数据集",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "frontend",
+    "infra"
+   ],
+   "created": "2026-03-18",
+   "archived": false
+  },
+  {
+   "name": "XiaoYouChR/Ghost-Downloader-3",
+   "stars": 24458,
+   "lang": "Python",
+   "desc": "你唯一需要的下载器。下载器的集大成者",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "frontend",
+    "devtools"
+   ],
+   "created": "2023-08-16",
+   "archived": false
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "stars": 24383,
+   "lang": "Python",
+   "desc": "让 AI 在聊天里干活，接 Discord、Slack",
+   "bucket": "replace",
+   "tags": [
+    "parallel",
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2022-12-07",
+   "archived": false
+  },
+  {
+   "name": "latent-spaces/brag",
+   "stars": 24096,
+   "lang": "Python",
+   "desc": "你做出来了，现在来炫一下。一条命令把刚完成的项目变成简短可分享的发布视频",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-06-16",
+   "archived": false
+  },
+  {
+   "name": "firecrawl/anydoc",
+   "stars": 23963,
+   "lang": "Rust",
+   "desc": "将 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 转换为干净的 Markdown。使用 Rust 构建，提供 Node.js 和 Python 绑定",
+   "bucket": "memory",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-08-03",
+   "archived": false
+  },
+  {
+   "name": "Zagitta/gpu-unlock",
+   "stars": 23846,
+   "lang": "C",
+   "desc": "你的 GeForce 以半速运行 AI。这个项目为 20/30/40 系列显卡解决此问题。FP16 / BF16 / TF32 张量吞吐最高提升 2 倍",
+   "bucket": "local",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-10-18",
+   "archived": false
+  },
+  {
+   "name": "KKKKhazix/khazix-skills",
+   "stars": 23564,
+   "lang": "Python",
+   "desc": "卡兹克开源的一整套 AI 技能",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-06",
+   "archived": false
+  },
+  {
+   "name": "zhouxiaoka/autoclip",
+   "stars": 23468,
+   "lang": "Python",
+   "desc": "开源版 OpusClip，本地跑的 AI 剪辑，零订阅",
+   "bucket": "content",
+   "tags": [
+    "replace"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2025-07-08",
+   "archived": false
+  },
+  {
+   "name": "andrewyng/openworker",
+   "stars": 23450,
+   "lang": "Python",
+   "desc": "开源桌面 AI 同事，使用你自己的模型密钥或本地 Ollama 完成日常任务",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-07-20",
+   "archived": false
+  },
+  {
+   "name": "thesysdev/openui",
+   "stars": 23367,
+   "lang": "TypeScript",
+   "desc": "生成式 UI 的开放标准",
+   "bucket": "hands",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2024-12-02",
+   "archived": false
+  },
+  {
+   "name": "cursor/plugins",
+   "stars": 23180,
+   "lang": "TypeScript",
+   "desc": "Cursor 插件规范与官方插件",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-01-23",
+   "archived": false
+  },
+  {
+   "name": "PrimeIntellect-ai/prime-agent",
+   "stars": 23106,
+   "lang": "Rust",
+   "desc": "面向编码工作流和长时间自主任务的自改进 RLM agent",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-05-08",
+   "archived": false
+  },
+  {
+   "name": "storytold/pdfcraft",
+   "stars": 23027,
+   "lang": "Rust",
+   "desc": "PdfCraft：完全用纯 Rust 从零编写的开源 PDF 阅读器和编辑器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-09-30",
+   "archived": false
+  },
+  {
+   "name": "xerj-org/xerj",
+   "stars": 22855,
+   "lang": "Rust",
+   "desc": "面向 bot 和 agent 的 AI 搜索引擎与 MCP server。单个 Rust 二进制文件即可为代码、文档、日志、JSONL/CSV 和 PDF 建立索引，支持 BM25 全文、向量和混合搜索、无需 grep 的代码搜索、agent memory 和 RAG。兼容 Elasticsearch 的 API；Corpus Hub 提供数百个参考记忆语料库",
+   "bucket": "memory",
+   "tags": [
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2026-06-30",
+   "archived": false
+  },
+  {
+   "name": "ag-ui-protocol/ag-ui",
+   "stars": 22588,
+   "lang": "TypeScript",
+   "desc": "AG-UI：Agent-User 交互协议。将 agent 引入前端应用",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2025-05-07",
+   "archived": false
+  },
+  {
+   "name": "Universidade-Livre/ciencia-da-computacao",
+   "stars": 21355,
+   "lang": "",
+   "desc": "计算机科学的自学路线",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "learning"
+   ],
+   "created": "2021-06-27",
+   "archived": false
+  },
+  {
+   "name": "firecrawl/pdf-inspector",
+   "stars": 20346,
+   "lang": "Rust",
+   "desc": "用 Rust 编写的高速 PDF 检查、分类与文本提取库。可智能识别扫描版与文本版 PDF，从而支持智能路由决策",
+   "bucket": "hands",
+   "tags": [
+    "memory"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-02-06",
+   "archived": false
+  },
+  {
+   "name": "NVIDIA/auto-ontology",
+   "stars": 20013,
+   "lang": "Python",
+   "desc": "在数据上建一层语义图谱推理",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-27",
+   "archived": false
+  },
+  {
+   "name": "rocketride-org/rocketride-server",
+   "stars": 19880,
+   "lang": "Python",
+   "desc": "RocketRide 是一个开源 AI 元框架，拥有唯一基于 C++ 构建的企业级运行时。构建、测试并发布可在生产环境中扩展的持久化 agent",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2026-02-11",
+   "archived": false
+  },
+  {
+   "name": "storytold/filmcraft",
+   "stars": 19836,
+   "lang": "Rust",
+   "desc": "FilmCraft：一个从零用纯 Rust 编写的开源非线性视频编辑器",
+   "bucket": "replace",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-09-30",
+   "archived": false
+  },
+  {
+   "name": "openai/math",
+   "stars": 19550,
+   "lang": "Lean",
+   "desc": "由 OpenAI 内部模型研究开放研究问题时产出的数学论文与证明文件",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-10-06",
+   "archived": false
+  },
+  {
+   "name": "storytold/wordcraft",
+   "stars": 19253,
+   "lang": "Rust",
+   "desc": "WordCraft：一个用纯 Rust 从零编写的开源洁净室文字处理器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-10-07",
+   "archived": false
+  },
+  {
+   "name": "we-promise/sure",
+   "stars": 19046,
+   "lang": "Ruby",
+   "desc": "面向所有人的个人财务应用（由所有人共同打造）",
+   "bucket": "replace",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2025-07-23",
+   "archived": false
+  },
+  {
+   "name": "google/artemis",
+   "stars": 19005,
+   "lang": "Python",
+   "desc": "ARTEMIS 可将自然语言指令转化为可靠的 Android 自动化。它自动化端到端工作流、捕获日志，并与 Antigravity、Codex、Claude Code 等 AI 编码助手无缝集成。在 AndroidWorld Benchmark 上成功率超过 99%",
+   "bucket": "hands",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-08-13",
+   "archived": false
+  },
+  {
+   "name": "magnitudedev/magnitude",
+   "stars": 18912,
+   "lang": "Rust",
+   "desc": "把模型摊到 GPU、内存、SSD 三级",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-06-12",
+   "archived": false
+  },
+  {
+   "name": "janestreet/agent_skills",
+   "stars": 18529,
+   "lang": "",
+   "desc": "Jane Street 开源的 agent 技能",
+   "bucket": "expertise",
+   "tags": [
+    "skillpack"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-11-03",
+   "archived": false
+  },
+  {
+   "name": "langchain-ai/openwiki",
+   "stars": 18345,
+   "lang": "TypeScript",
+   "desc": "OpenWiki 是一个为代码库编写和维护 agent 文档的 CLI",
+   "bucket": "memory",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-06-22",
+   "archived": false
+  },
+  {
+   "name": "Tracer-Cloud/opensre",
+   "stars": 18098,
+   "lang": "Python",
+   "desc": "面向 CI/CD 可靠性的开源 agent",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2026-01-13",
+   "archived": false
+  },
+  {
+   "name": "FlashML-org/FreeToken",
+   "stars": 17978,
+   "lang": "Python",
+   "desc": "FreeToken 将数据中心级模型服务带到你的桌面。在本地快速高效地运行超大模型",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-07-20",
+   "archived": false
+  },
+  {
+   "name": "xtool-org/xtool",
+   "stars": 17603,
+   "lang": "Swift",
+   "desc": "跨平台 Xcode，用 SwiftPM 在 Linux 上构建 iOS",
+   "bucket": "replace",
+   "tags": [
+    "play"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2024-11-17",
+   "archived": false
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "stars": 17244,
+   "lang": "TypeScript",
+   "desc": "一套为 Stitch MCP 服务器设计的 Agent Skills 库。每个 skill 都遵循 Agent Skills 开放标准，可兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 agent",
+   "bucket": "expertise",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-01-16",
+   "archived": false
+  },
+  {
+   "name": "dreammis/social-auto-upload",
+   "stars": 17039,
+   "lang": "Python",
+   "desc": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2023-12-04",
+   "archived": false
+  },
+  {
+   "name": "storytold/lightcraft",
+   "stars": 16944,
+   "lang": "Rust",
+   "desc": "LightCraft：一个从零用纯 Rust 编写的开源非破坏性照片编辑器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-09-30",
+   "archived": false
+  },
+  {
+   "name": "yc-software/qm",
+   "stars": 16610,
+   "lang": "TypeScript",
+   "desc": "面向团队的多玩家 agent 框架",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-07-29",
+   "archived": false
+  },
+  {
+   "name": "backnotprop/plannotator",
+   "stars": 16404,
+   "lang": "TypeScript",
+   "desc": "让你持续跟进并掌控 agent 的工作区",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2025-12-28",
+   "archived": false
+  },
+  {
+   "name": "miuuyy/codex-chatgpt-web",
+   "stars": 16157,
+   "lang": "TypeScript",
+   "desc": "将 ChatGPT Web（含 Pro）作为 Codex 中的原生模型使用",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-07-26",
+   "archived": false
+  },
+  {
+   "name": "peach-mitao/peach",
+   "stars": 15970,
+   "lang": "Python",
+   "desc": "Peach：本地优先的视频元数据抓取与媒体管理器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "frontend",
+    "devtools"
+   ],
+   "created": "2026-08-19",
+   "archived": false
+  },
+  {
+   "name": "CopilotKit/OpenBot",
+   "stars": 15625,
+   "lang": "TypeScript",
+   "desc": "闭源 AI bot 的开源自托管替代",
+   "bucket": "replace",
+   "tags": [
+    "replace",
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2026-08-17",
+   "archived": false
+  },
+  {
+   "name": "Fei-Away/Codex-Dream-Skin",
+   "stars": 15562,
+   "lang": "JavaScript",
+   "desc": "给 Codex 换壁纸，原生控件一个不少",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-07-15",
+   "archived": false
+  },
+  {
+   "name": "google/ax",
+   "stars": 15260,
+   "lang": "Go",
+   "desc": "Agent Executor (AX) 是 Google 开源的 agent 编排运行时",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-03-30",
+   "archived": false
+  },
+  {
+   "name": "palmier-io/palmier-pro",
+   "stars": 14854,
+   "lang": "Swift",
+   "desc": "为 AI 打造的 macOS 视频编辑器",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-04-07",
+   "archived": false
+  },
+  {
+   "name": "gamedev-skills/awesome-gamedev-agent-skills",
+   "stars": 14505,
+   "lang": "Python",
+   "desc": "79 个游戏开发技能，带引擎路由",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-06-24",
+   "archived": false
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "stars": 14092,
+   "lang": "Python",
+   "desc": "面向编码智能体的本地视频编辑器：42 个 FFmpeg 工具，配备机器可读契约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。支持剪辑、字幕、重新构图、响度调整和平台导出。无需云端，无需 API 密钥",
+   "bucket": "hands",
+   "tags": [
+    "content"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-09-03",
+   "archived": false
+  },
+  {
+   "name": "Minireel/HGhub",
+   "stars": 14003,
+   "lang": "Rust",
+   "desc": "插件化的本地播放器",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-11-03",
+   "archived": false
+  },
+  {
+   "name": "XiaomiMiMo/MiMo-Code",
+   "stars": 13811,
+   "lang": "TypeScript",
+   "desc": "MiMo Code：模型与智能体共同进化之地",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-06-10",
+   "archived": false
+  },
+  {
+   "name": "openvinotoolkit/openvino",
+   "stars": 13776,
+   "lang": "C++",
+   "desc": "OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "learning"
+   ],
+   "created": "2018-10-15",
+   "archived": false
+  },
+  {
+   "name": "kunkundi/crossdesk",
+   "stars": 13185,
+   "lang": "C++",
+   "desc": "轻量跨平台远程桌面，支持网页端",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2023-11-20",
+   "archived": false
+  },
+  {
+   "name": "hydra-db/hydradb",
+   "stars": 13181,
+   "lang": "Rust",
+   "desc": "HydraDB - 基于对象存储的快速图数据库",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "infra"
+   ],
+   "created": "2026-07-03",
+   "archived": false
+  },
+  {
+   "name": "GoogleChrome/modern-web-guidance-src",
+   "stars": 12556,
+   "lang": "TypeScript",
+   "desc": "让你的编码智能体掌握最新的 Web 最佳实践",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-01-27",
+   "archived": false
+  },
+  {
+   "name": "XiaomingX/ai-money-maker-handbook",
+   "stars": 12340,
+   "lang": "CSS",
+   "desc": "AI 副业赚钱合集",
+   "bucket": "money",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "frontend",
+    "devtools"
+   ],
+   "created": "2024-11-12",
+   "archived": false
+  },
+  {
+   "name": "mezod/awesome-indie",
+   "stars": 12019,
+   "lang": "",
+   "desc": "独立开发者赚钱的资源",
+   "bucket": "money",
+   "tags": [
+    "learn"
+   ],
+   "themes": [
+    "devtools",
+    "learning"
+   ],
+   "created": "2017-05-03",
+   "archived": false
+  },
+  {
+   "name": "RinDig/icm-architect",
+   "stars": 11941,
+   "lang": "Python",
+   "desc": "用文件夹结构当 agent 架构",
+   "bucket": "craft",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-07-18",
+   "archived": false
+  },
+  {
+   "name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+   "stars": 11922,
+   "lang": "C#",
+   "desc": "在光盘背面烧出能看见的图案",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-08-23",
+   "archived": false
+  },
+  {
+   "name": "BitterSecurity/Decepticon",
+   "stars": 11617,
+   "lang": "Python",
+   "desc": "红队用的全自主黑客 agent",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2025-06-06",
+   "archived": false
+  },
+  {
+   "name": "twobirdsfly/Hentai-Park",
+   "stars": 11475,
+   "lang": "TypeScript",
+   "desc": "跨平台成人内容聚合客户端",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-10-11",
+   "archived": false
+  },
+  {
+   "name": "mjmirza/app-store-compliance",
+   "stars": 11283,
+   "lang": "Shell",
+   "desc": "避免常见的 App Store 和 Google Play 审核拒绝。开源行动手册与提交前防护，包含 128 个有据可查的拒绝模式及修复方案、隐私清单与数据安全检查、117 个跟踪截止日期（EU AI Act、DSA、COPPA、年龄相关法律），以及面向 AI 编码智能体的 skill",
+   "bucket": "craft",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-06-06",
+   "archived": false
+  },
+  {
+   "name": "lnkiai/m3e-canvas",
+   "stars": 11185,
+   "lang": "TypeScript",
+   "desc": "在浏览器中绘制 Material 3 Expressive 界面草图，并将其转化为 vibe-coding 提示词",
+   "bucket": "craft",
+   "tags": [
+    "taste"
+   ],
+   "themes": [
+    "frontend"
+   ],
+   "created": "2026-09-02",
+   "archived": false
+  },
+  {
+   "name": "antoniaci/blackbird",
+   "stars": 10761,
+   "lang": "Python",
+   "desc": "按用户名和邮箱搜社交账号",
+   "bucket": "play",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "security"
+   ],
+   "created": "2022-05-06",
+   "archived": false
+  },
+  {
+   "name": "ethanplusai/sellbird",
+   "stars": 10676,
+   "lang": "Python",
+   "desc": "跑在你的套餐上的外联平台",
+   "bucket": "money",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-03-12",
+   "archived": false
+  },
+  {
+   "name": "astrid-runtime/astrid",
+   "stars": 10302,
+   "lang": "Rust",
+   "desc": "Astrid 是一个可移植、能力安全的操作系统，用于可组合软件",
+   "bucket": "parallel",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-02-15",
+   "archived": false
+  },
+  {
+   "name": "MervinPraison/PraisonAI",
+   "stars": 10242,
+   "lang": "Python",
+   "desc": "私有 agent，给监管严格的团队",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2024-03-19",
+   "archived": false
+  },
+  {
+   "name": "tradermonty/claude-trading-skills",
+   "stars": 9677,
+   "lang": "Python",
+   "desc": "面向股票投资者和交易者的 Claude Code skills",
+   "bucket": "money",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2025-10-19",
+   "archived": false
+  },
+  {
+   "name": "anhao/ai-pose-gallery-zh",
+   "stars": 9532,
+   "lang": "TypeScript",
+   "desc": "中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊",
+   "bucket": "content",
+   "tags": [
+    "expertise"
+   ],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-10-27",
+   "archived": false
+  },
+  {
+   "name": "zeux/meshoptimizer",
+   "stars": 9369,
+   "lang": "C++",
+   "desc": "让 3D 网格更小、渲染更快",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2016-09-09",
+   "archived": false
+  },
+  {
+   "name": "fluxcd/flux2",
+   "stars": 8760,
+   "lang": "Go",
+   "desc": "GitOps 持续交付，集群跟着仓库走",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "infra"
+   ],
+   "created": "2020-04-24",
+   "archived": false
+  },
+  {
+   "name": "PurpleDoubleD/locally-uncensored",
+   "stars": 8475,
+   "lang": "TypeScript",
+   "desc": "桌面端本地 AI 一体机",
+   "bucket": "local",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "infra"
+   ],
+   "created": "2026-03-24",
+   "archived": false
+  },
+  {
+   "name": "dmtrKovalenko/fframes",
+   "stars": 6839,
+   "lang": "Rust",
+   "desc": "快得不像话的程序化视频渲染",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2021-11-22",
+   "archived": false
+  },
+  {
+   "name": "mromidev/claude-animated-shorts",
+   "stars": 6759,
+   "lang": "TypeScript",
+   "desc": "用 three.js 做 2D 角色动画短片",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2026-11-01",
+   "archived": false
+  },
+  {
+   "name": "arjun988/blender-skills",
+   "stars": 6742,
+   "lang": "TypeScript",
+   "desc": "94 个 Blender 专用技能",
+   "bucket": "expertise",
+   "tags": [
+    "hands"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-07-05",
+   "archived": false
+  },
+  {
+   "name": "jesdga95/basalt",
+   "stars": 6737,
+   "lang": "C++",
+   "desc": "针对 NVIDIA Blackwell 优化的本地引擎",
+   "bucket": "local",
+   "tags": [],
+   "themes": [
+    "ai-ml"
+   ],
+   "created": "2026-10-06",
+   "archived": false
+  },
+  {
+   "name": "n8n-io/nod",
+   "stars": 6618,
+   "lang": "TypeScript",
+   "desc": "开源个人智能体，拥有自己的电脑。它会追催发票、为你的通话做准备、在真实网站上取消试用订阅，并在行动前先征求同意。在你自己的机器上运行，使用你选择的模型。由 n8n 出品",
+   "bucket": "parallel",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-09-25",
+   "archived": false
+  },
+  {
+   "name": "weave-os/router",
+   "stars": 6384,
+   "lang": "Go",
+   "desc": "50 毫秒内把请求路由到对的模型",
+   "bucket": "save-money",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2026-04-27",
+   "archived": false
+  },
+  {
+   "name": "zed-industries/gpui",
+   "stars": 6175,
+   "lang": "Rust",
+   "desc": "Zed 的 GPU 加速 Rust UI 框架",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "frontend"
+   ],
+   "created": "2022-06-20",
+   "archived": false
+  },
+  {
+   "name": "jiwoochris/artex-global",
+   "stars": 5869,
+   "lang": "Go",
+   "desc": "ARTEX 的国际版，默认英文",
+   "bucket": "craft",
+   "tags": [
+    "security"
+   ],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-10-03",
+   "archived": false
+  },
+  {
+   "name": "ArnasDon/wacrm",
+   "stars": 4625,
+   "lang": "TypeScript",
+   "desc": "WhatsApp 的自托管 CRM 模板",
+   "bucket": "replace",
+   "tags": [
+    "replace",
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-04-16",
+   "archived": false
+  },
+  {
+   "name": "Asymptote-Labs/agent-beacon",
+   "stars": 4383,
+   "lang": "Go",
+   "desc": "跨 harness 的自我改进记忆层",
+   "bucket": "memory",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "security",
+    "ai-ml"
+   ],
+   "created": "2026-05-12",
+   "archived": false
+  },
+  {
+   "name": "abhinavxd/libredesk",
+   "stars": 4072,
+   "lang": "Go",
+   "desc": "单文件自托管客服台，替 Intercom",
+   "bucket": "replace",
+   "tags": [
+    "replace",
+    "selfhost"
+   ],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "frontend"
+   ],
+   "created": "2024-05-12",
+   "archived": false
+  },
+  {
+   "name": "MiniMax-AI/minimax-code",
+   "stars": 3415,
+   "lang": "TypeScript",
+   "desc": "MiniMax 的编码 agent",
+   "bucket": "parallel",
+   "tags": [],
+   "themes": [
+    "agent-skills"
+   ],
+   "created": "2026-06-01",
+   "archived": false
+  },
+  {
+   "name": "flectar/mail",
+   "stars": 3277,
+   "lang": "Rust",
+   "desc": "为速度重写的邮件客户端，只有二十兆",
+   "bucket": "replace",
+   "tags": [],
+   "themes": [
+    "devtools"
+   ],
+   "created": "2026-09-03",
+   "archived": false
+  },
+  {
+   "name": "ravindu644/Droidspaces-OSS",
+   "stars": 3178,
+   "lang": "Kotlin",
+   "desc": "在 Android 上跑完整 Linux",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "infra"
+   ],
+   "created": "2026-02-18",
+   "archived": false
+  },
+  {
+   "name": "laravel/rust",
+   "stars": 3160,
+   "lang": "TypeScript",
+   "desc": "Laravel 的 Rust 全栈框架",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-10-05",
+   "archived": false
+  },
+  {
+   "name": "pookjw/HermesEnabler",
+   "stars": 2789,
+   "lang": "Objective-C",
+   "desc": "在任何 Apple Watch 设备上启用 Hermès 表盘",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2024-12-14",
+   "archived": false
+  },
+  {
+   "name": "figma/mcp-server-guide",
+   "stars": 2613,
+   "lang": "Python",
+   "desc": "Figma MCP 服务器的用法指南",
+   "bucket": "hands",
+   "tags": [
+    "craft"
+   ],
+   "themes": [
+    "agent-skills",
+    "devtools"
+   ],
+   "created": "2025-08-05",
+   "archived": false
+  },
+  {
+   "name": "anthropics/formal-math",
+   "stars": 2405,
+   "lang": "Lean",
+   "desc": "形式化数学",
+   "bucket": "learn",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-08-06",
+   "archived": false
+  },
+  {
+   "name": "CzzzzzzJ/mdldm-maitian",
+   "stars": 2361,
+   "lang": "JavaScript",
+   "desc": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-11-14",
+   "archived": false
+  },
+  {
+   "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "stars": 2224,
+   "lang": "Lua",
+   "desc": "流放之路的构筑模拟器",
+   "bucket": "play",
+   "tags": [],
+   "themes": [
+    "other"
+   ],
+   "created": "2024-12-02",
+   "archived": false
+  },
+  {
+   "name": "hanliang97/MatrixMedia",
+   "stars": 1788,
+   "lang": "JavaScript",
+   "desc": "视频矩阵工具 vue electorn puppeteer 批量发布 视频到各个视频平台 自媒体 矩阵 抖音 小红书 头条 视频号 快手等 ai 自动化 cli",
+   "bucket": "content",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml",
+    "devtools"
+   ],
+   "created": "2026-03-21",
+   "archived": false
+  },
+  {
+   "name": "forcedotcom/sf-skills",
+   "stars": 1555,
+   "lang": "Python",
+   "desc": "Salesforce 的应用构建技能集",
+   "bucket": "expertise",
+   "tags": [],
+   "themes": [
+    "agent-skills",
+    "ai-ml"
+   ],
+   "created": "2025-11-07",
+   "archived": false
+  },
+  {
+   "name": "laravel/rust-framework",
+   "stars": 1259,
+   "lang": "Rust",
+   "desc": "Laravel 框架的 Rust 实现",
+   "bucket": "build",
+   "tags": [
+    "selfhost"
+   ],
+   "themes": [
+    "other"
+   ],
+   "created": "2026-10-05",
+   "archived": false
+  }
+ ]
+}
